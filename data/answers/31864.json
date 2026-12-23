@@ -1,0 +1,122 @@
+[
+ {
+  "patient": "31864",
+  "question": "How did the patient respond to calcium and vitamin d?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Calcium and vitamin D were given without any improvement.",
+    "sources": [
+     "C7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "She was given calcitriol in 0.25 mg daily doses.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "She stopped all treatments when there was no improvement.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C7",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.028,
+   "total": 3.21
+  }
+ },
+ {
+  "patient": "31864",
+  "question": "Why was the cesarean section was planned but not performed performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "She was told she would need a cesarean section because she had a contracted pelvis.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "But I went into labor before I was able to have a cesarean section and delivered vaginally.",
+    "sources": [
+     "C6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N2",
+   "C6"
+  ],
+  "seconds": {
+   "search": 0.031,
+   "total": 2.74
+  }
+ },
+ {
+  "patient": "31864",
+  "question": "When did the inability to walk start?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "She was unable to walk for the last 4 years.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "She did not walk until she was 2.5 years old.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.015,
+   "total": 2.44
+  }
+ },
+ {
+  "patient": "31864",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N5",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.019,
+   "total": 0.02
+  }
+ }
+]

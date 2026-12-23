@@ -1,0 +1,123 @@
+[
+ {
+  "patient": "130639",
+  "question": "What did the Cultures for microbiology and histology show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Microbiology cultures were positive for Enterococcus faecium in one out of six samples.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Histology revealed fibrosis, chronic inflammation, calcifications, macrophages, and giant cells.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Urine cultures were negative.",
+    "sources": [
+     "C13"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C7",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 3.96
+  }
+ },
+ {
+  "patient": "130639",
+  "question": "What dose of antibiotic prophylaxis was given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "2 g of cefazolin was given as antibiotic prophylaxis.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "N9",
+   "C8"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.19
+  }
+ },
+ {
+  "patient": "130639",
+  "question": "What was the outcome of the bilateral total hip replacement?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient was scheduled for bilateral total hip replacement.",
+    "sources": [
+     "C4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "5 months later, the patient underwent surgery.",
+    "sources": [
+     "N2",
+     "N9"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "The left hip was performed 6 days after.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C4",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.023,
+   "total": 3.75
+  }
+ },
+ {
+  "patient": "130639",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.023,
+   "total": 0.02
+  }
+ }
+]

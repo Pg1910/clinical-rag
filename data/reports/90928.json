@@ -1,0 +1,156 @@
+{
+ "patient": "90928",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 9 month old girl presented to the Emergency Department with a dog bite to her face.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She had multiple lacerations to her face, including the right zygoma and left eye lid.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The ophthalmologist found no ocular injury.",
+     "sources": [
+      "C6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was distressed about the injuries.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "She sustained an open fracture of her left mandible.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A five hole 1.2 mm titanium plate and four 3 mm screws were used to treat the fracture.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Facial lacerations were irrigated with normal saline and chlorhexidine.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Fine nylon sutures were used for primary closure of the lacerations.",
+     "sources": [
+      "N6",
+      "N5"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The facial wounds were healing well seven days later.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient sustained a facial laceration with an open fracture of the mandible.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Facial wounds were cleaned with aqueous iodine solution.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She was started on Co-Amoxiclav and paracetamol.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She was transferred to our unit the following day.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Primary closure of her facial lacerations was performed under general anaesthesia.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The plate and screws were removed ten weeks after the first operation.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "An intra-oral examination was not possible due to parental distress.",
+   "reason": "negation",
+   "explanation": "The record says the opposite, or does not rule this out.",
+   "section": "What the patient reported"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 3
+ },
+ "seconds": {
+  "search": 0.167,
+  "model": 13.25,
+  "check": 0.012,
+  "total": 13.43
+ }
+}

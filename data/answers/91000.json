@@ -1,0 +1,106 @@
+[
+ {
+  "patient": "91000",
+  "question": "What did the Cardiac exercise stress test show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The stress test revealed a normal ejection fraction.",
+    "sources": [
+     "C18"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The stress test showed a dilated left atrium.",
+    "sources": [
+     "C18"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The stress test showed apical wall motion abnormality.",
+    "sources": [
+     "C18"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C18",
+   "C19"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 3.51
+  }
+ },
+ {
+  "patient": "91000",
+  "question": "What did the blood pressure measurement show?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [
+   {
+    "text": "The blood pressure measurement showed 165/81.",
+    "reason": "number",
+    "explanation": "A number in this statement is not in the record it cites."
+   }
+  ],
+  "closest": [
+   "N5",
+   "C10",
+   "N15"
+  ],
+  "seconds": {
+   "search": 0.027,
+   "total": 1.93
+  }
+ },
+ {
+  "patient": "91000",
+  "question": "Why was intravenous morphine given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Intravenous morphine subsided the chest pain in the emergency room.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "C16",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.023,
+   "total": 2.06
+  }
+ },
+ {
+  "patient": "91000",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 0.02
+  }
+ }
+]

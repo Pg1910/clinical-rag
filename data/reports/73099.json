@@ -1,0 +1,144 @@
+{
+ "patient": "73099",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient’s sister also has DEB with similar symptoms.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He experienced occasional heartburn since the age of four.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Dysphagia first appeared at age nine and was episodal.",
+     "sources": [
+      "C4"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "He reported a deterioration of dysphagia at age nineteen.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A barium swallow test one year after dilatation revealed esophageal constriction at the same level.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "In 2014, he was diagnosed with hematochezia and hypogastric pain.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Colonoscopy revealed nonspecific inflammatory infiltration in the ascending colon and ileum.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": []
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The patient was treated with PPI and prokinetic drugs intravenously.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Esophageal discomfort improved with the administered medications.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He was discharged with a recommendation for soft food and continued medication.",
+     "sources": [
+      "N13",
+      "C12"
+     ],
+     "corrected": true
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient was diagnosed with DEB at age eight with widespread blisters since six months of age.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "A 1997 endoscopic esophageal dilatation was performed to address a stenosis 18cm from incisors.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "Three years prior, he experienced hemoptysis with a suspected DEB-related pulmonary bleeding.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The patient’s symptoms suggest a chronic esophageal stenosis and dysphagia.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Diagnosis"
+  },
+  {
+   "text": "A follow-up appointment was scheduled in one month.",
+   "reason": "number",
+   "explanation": "A number in this statement is not in the record it cites.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 15,
+  "kept": 10,
+  "removed": 5,
+  "corrected": 2
+ },
+ "seconds": {
+  "search": 0.279,
+  "model": 14.2,
+  "check": 0.053,
+  "total": 14.53
+ }
+}

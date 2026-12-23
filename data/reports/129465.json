@@ -1,0 +1,156 @@
+{
+ "patient": "129465",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient is a 73-year-old Caucasian female with a history of hypertension and type 2 diabetes.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She had a lumpectomy of the left breast and axillary lymph node dissection 7 years prior.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She received radiation therapy and seven cycles of adjuvant chemotherapy.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She was prescribed Anastrozole for 5 years.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced mild tenderness on palpation of the right subcostal region.",
+     "sources": [
+      "C8"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "CT scans revealed a 7 cm solid hepatic lesion at segments VI and VII.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A 1 cm calcified lesion was identified at the tail of the pancreas (left).",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Tumor markers were within normal limits.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Biopsies showed primary HCC in the hepatic mass.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The pancreatic biopsy revealed chronic fibrosis without malignancy.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has low-grade HCC with liver margins widely free from malignant infiltration.",
+     "sources": [
+      "N12"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Hepatic segments VI and VII were resected.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Follow-up CT scans showed a subcapsular hepatic fluid collection.",
+     "sources": [
+      "N14"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient remains disease-free 2 years after the operation.",
+     "sources": [
+      "N14"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "No adjuvant therapy was administered.",
+     "sources": [
+      "N2",
+      "N14"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The patient will be seen for follow-up in a few weeks.",
+     "sources": [
+      "C19"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 16,
+  "kept": 16,
+  "removed": 0,
+  "corrected": 2
+ },
+ "seconds": {
+  "search": 0.167,
+  "model": 14.31,
+  "check": 0.023,
+  "total": 14.5
+ }
+}

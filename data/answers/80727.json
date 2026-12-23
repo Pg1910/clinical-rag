@@ -1,0 +1,94 @@
+[
+ {
+  "patient": "80727",
+  "question": "What did the Blood cultures show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Blood cultures did not grow any bacterial or fungal organisms.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C6",
+   "N14",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 2.04
+  }
+ },
+ {
+  "patient": "80727",
+  "question": "What did the trans-esophageal echocardiogram show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A trans-esophageal echocardiogram showed suspicion that one her atrial lead was extravascular.",
+    "sources": [
+     "C6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C5",
+   "C6"
+  ],
+  "seconds": {
+   "search": 0.046,
+   "total": 2.15
+  }
+ },
+ {
+  "patient": "80727",
+  "question": "Why was vancomycin and ceftriaxone given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Vancomycin and ceftriaxone were given based on a suspected pacemaker pocket infection.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C8",
+   "N9"
+  ],
+  "seconds": {
+   "search": 0.029,
+   "total": 2.2
+  }
+ },
+ {
+  "patient": "80727",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N1",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 4.49
+  }
+ }
+]

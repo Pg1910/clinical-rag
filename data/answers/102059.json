@@ -1,0 +1,122 @@
+[
+ {
+  "patient": "102059",
+  "question": "What did the Left T8 segmental artery angiography show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Left T8 segmental artery angiography visualized a small size of the ASA.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C10",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.028,
+   "total": 2.11
+  }
+ },
+ {
+  "patient": "102059",
+  "question": "What did the neurologic examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The neurologic examination revealed grade IV motor power on both lower extremities.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Pain sensation was lost below the level of the xiphoid process.",
+    "sources": [
+     "N10"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Touch sense and proprioception were intact.",
+    "sources": [
+     "N10"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N9",
+   "N12",
+   "N10"
+  ],
+  "seconds": {
+   "search": 0.019,
+   "total": 3.44
+  }
+ },
+ {
+  "patient": "102059",
+  "question": "Why was early spine surgery given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Early spine surgery was planned at T8 decompression and stabilization.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The MRI revealed ischemia or infarction of the anterior spinal cord at T8.",
+    "sources": [
+     "N13"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "T8 roots were resected during the tumor removal.",
+    "sources": [
+     "N8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C8",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 3.77
+  }
+ },
+ {
+  "patient": "102059",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.035,
+   "total": 0.04
+  }
+ }
+]

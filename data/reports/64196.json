@@ -1,0 +1,164 @@
+{
+ "patient": "64196",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 66-year-old man presented with an anterior shoulder dislocation following a ski fall.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient initially had no neurological dysfunction or pulse deficit.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Reduction attempts were unsuccessful, requiring general anesthesia.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A hematoma developed in the deltopectoral region during the second reduction attempt.",
+     "sources": [
+      "N2",
+      "N1"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The patient experienced loss of palpable peripheral pulse and upper limb ischemia.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A CT scan revealed a compressive hematoma in the axillary region.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The CT scan showed disruption of the axillary artery flow.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The CT scan also identified bilateral pulmonary embolisms.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The dislocation was successfully reduced in the operating room.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An emergency vascular management was performed, including dissection and thromboembolectomy.",
+     "sources": [
+      "N4",
+      "N3"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient had a disrupted axillary artery with extravasation of contrast.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An angioplasty balloon was used to control proximal bleeding.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "An incision was made and the hematoma was decompressed.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An end-to-end anastomosis was performed on the humeral artery.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient received intravenous heparin and then oral anticoagulants.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Doppler ultrasound showed a good morphologic and hemodynamic result.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Electromyogram results indicated a distal brachial plexus stunning.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 17,
+  "kept": 17,
+  "removed": 0,
+  "corrected": 2
+ },
+ "seconds": {
+  "search": 0.177,
+  "model": 13.99,
+  "check": 0.011,
+  "total": 14.18
+ }
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "patient": "87064",
+  "question": "What follow-up was planned or carried out?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The treating psychiatrist contacted the department of medical eligibility.",
+    "sources": [
+     "N11"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N26",
+   "N2",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.017,
+   "total": 1.88
+  }
+ },
+ {
+  "patient": "87064",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N4",
+   "N1",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.014,
+   "total": 0.01
+  }
+ }
+]

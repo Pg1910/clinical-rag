@@ -1,0 +1,161 @@
+{
+ "patient": "159570",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 21-year-old female patient presented with throbbing pain in relation to upper left canine tooth.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The tooth had a history of occasional pain since 1 year related to orthognathic surgery.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She experienced pain on vertical and lateral percussions of the tooth.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A 9mm periodontal pocket was noted at the distal area of the tooth.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was unwilling for extraction and prosthetic rehabilitation.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A root injury was identified in the middle third of the root.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The root area showed fast resorption with alveolar bone loss.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A periodontal pocket of 10 mm was present disto-labially.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Another periodontal pocket of 9 mm was present distally.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Edematous gingiva and purulent exudation were observed.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has a periodontal abscess.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Root canal treatment was performed to relieve acute symptoms.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Chlorhexidine gluconate 0.12% was used to control inflammation.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A modified Widman flap surgery was performed with glassionomer cement restoration.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Bone deposition and adaptation of the flap were observed six months later.",
+     "sources": [
+      "N15"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient has an endodontic infection.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Diagnosis"
+  },
+  {
+   "text": "Doxycycline 100 mg was prescribed for 10 days.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 15,
+  "removed": 2,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.165,
+  "model": 14.81,
+  "check": 0.009,
+  "total": 14.98
+ }
+}

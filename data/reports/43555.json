@@ -1,0 +1,162 @@
+{
+ "patient": "43555",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "Patient presented with a posterior thigh mass for more than a year.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Patient’s past medical history includes RCC, stage II, diagnosed 11 years ago.",
+     "sources": [
+      "C3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Patient underwent a left nephrectomy following RCC diagnosis.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Patient had metastasis to the pancreas and spleen 6 years ago.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A painless, tense mass measuring more than 25 cm was found in the left thigh.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The mass was hypervascular with numerous varicosities.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "FDG-PET/CT showed hypermetabolic activity with a uptake value of 3.8 to 4.1.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "MRI demonstrated a mesenchymal component in an encapsulated mass.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A core tissue biopsy showed well defined adipose tissue.",
+     "sources": [
+      "C14"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The mass was determined to be a metastasis from RCC.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The possibility of liposarcoma or angiosarcoma was considered.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Preembolization was performed followed by surgical resection.",
+     "sources": [
+      "C15"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A 28 x 17 x 7 cm mass was resected.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The mass was confirmed as a metastasis from RCC.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Patient also developed metastasis to the lateral ventricle in the brain.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Follow-up FDG-PET/CT revealed further RCC metastasis.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "Patient initially suspected a blood clot and was treated with warfarin.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 16,
+  "removed": 1,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.326,
+  "model": 15.68,
+  "check": 0.028,
+  "total": 16.03
+ }
+}

@@ -1,0 +1,93 @@
+[
+ {
+  "patient": "119140",
+  "question": "What did the X-ray show?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C10",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 0.02
+  }
+ },
+ {
+  "patient": "119140",
+  "question": "Why was steroid infiltration given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Steroid infiltration was mixed with 4 cc lidocaine and 1 cc depomedrol.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C3",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.017,
+   "total": 2.06
+  }
+ },
+ {
+  "patient": "119140",
+  "question": "What follow-up was planned or carried out?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A follow-up appointment was scheduled in three months.",
+    "sources": [
+     "C13"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Conservative treatment for osteoarthritis continued.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C13",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 2.55
+  }
+ },
+ {
+  "patient": "119140",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 0.02
+  }
+ }
+]

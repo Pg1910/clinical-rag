@@ -1,0 +1,160 @@
+{
+ "patient": "178381",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with severe swelling and facial asymmetry on the right mandibular molar region.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The swelling developed as a result of an infection three months previously.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Clinical examination revealed severe swelling without fluctuation upon palpation.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Submandibular lymphadenopathy was present in the right mandibular region.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The right mandibular first molar tooth had a deep caries cavity.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The tooth was not mobile during examination.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A tunnel-like defect was identified in the cortical bone.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The pathologic lesion was concluded to be Garre's osteomyelitis.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The diagnosis was due to a periapical infection.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Endodontic treatment was considered to retain the infected tooth.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was transferred to the surgical clinic for extraction.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Four months later, bone contours had returned to normal.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The facial asymmetry disappeared after the extraction.",
+     "sources": [
+      "N1",
+      "N8"
+     ],
+     "corrected": true
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient had been treated with antibiotics unsuccessfully.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "There was no specified passed or congenital disease in her medical history.",
+   "reason": "negation",
+   "explanation": "The record says the opposite, or does not rule this out.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "The patient denied any congenital diseases.",
+   "reason": "negation",
+   "explanation": "The record says the opposite, or does not rule this out.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "Dental extraction was considered due to cost and patient preference.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 13,
+  "removed": 4,
+  "corrected": 2
+ },
+ "seconds": {
+  "search": 0.366,
+  "model": 13.8,
+  "check": 0.041,
+  "total": 14.21
+ }
+}

@@ -1,0 +1,94 @@
+[
+ {
+  "patient": "89642",
+  "question": "What did the VQ scanning show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "VQ scanning showed a proven diagnosis of pulmonary embolus.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C3",
+   "C13"
+  ],
+  "seconds": {
+   "search": 0.068,
+   "total": 2.44
+  }
+ },
+ {
+  "patient": "89642",
+  "question": "What did the duplex scan of the lower limb arteries show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The duplex scan revealed ectatic iliacs and an abdominal aorta of 3.4 cms in diameter.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C9",
+   "C13"
+  ],
+  "seconds": {
+   "search": 0.078,
+   "total": 2.61
+  }
+ },
+ {
+  "patient": "89642",
+  "question": "Why was the operative exploration and inlay 8 mm ptfe graft performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "An inlay 8 mm PTFE graft was performed to revascularize the leg.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "N6",
+   "C14"
+  ],
+  "seconds": {
+   "search": 0.042,
+   "total": 2.44
+  }
+ },
+ {
+  "patient": "89642",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.055,
+   "total": 0.06
+  }
+ }
+]

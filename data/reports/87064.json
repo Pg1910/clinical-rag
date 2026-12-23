@@ -1,0 +1,154 @@
+{
+ "patient": "87064",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient is a seventy-three-year-old Saudi man with a twenty-five-year history of concern about having cancer.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient continued to visit multiple hospitals and clinics for twenty-five years.",
+     "sources": [
+      "N12",
+      "N4"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "He complained of variable symptoms and requested invasive tests weekly.",
+     "sources": [
+      "N12"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient successfully convinced physicians to order biopsies.",
+     "sources": [
+      "N12"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The patient underwent 18 abdominal and pelvis CT scans.",
+     "sources": [
+      "N16",
+      "N19"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "He underwent several biopsies including renal, prostate, and gastric biopsies.",
+     "sources": [
+      "N19"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s socioeconomic status was reported as low.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "A diagnosis of illness anxiety disorder was made.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The psychiatrist contacted medical eligibility to make the patient’s file eligible.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient continued to visit the clinic for regular follow-up for five years.",
+     "sources": [
+      "N26"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s visits decreased and arguments reduced over five years.",
+     "sources": [
+      "N27"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The hospital reported the case to medical eligibility due to the patient’s behavior.",
+     "sources": [
+      "C11"
+     ],
+     "corrected": true
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "He has repeatedly insisted he has cancer despite negative investigations.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "He had 11 chest CT scans, 7 brain CT scans, 4 chest MRIs, and 6 lumbar spine MRIs.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The patient requested a wide range of lab tests repeatedly.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "Physicians used a biopsychosocial model to address the patient’s fears unsuccessfully.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 12,
+  "removed": 4,
+  "corrected": 3
+ },
+ "seconds": {
+  "search": 0.167,
+  "model": 14.68,
+  "check": 0.011,
+  "total": 14.86
+ }
+}

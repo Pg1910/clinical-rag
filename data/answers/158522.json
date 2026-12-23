@@ -1,0 +1,108 @@
+[
+ {
+  "patient": "158522",
+  "question": "What did the endothelium and descemet's membrane examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The endothelium and Descemet’s membrane of the right eye were normal.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "N13",
+   "N12"
+  ],
+  "seconds": {
+   "search": 0.065,
+   "total": 2.43
+  }
+ },
+ {
+  "patient": "158522",
+  "question": "When did the deterioration of visual function start?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient presented with a progressive deterioration of visual function for the previous seven years.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.058,
+   "total": 3.35
+  }
+ },
+ {
+  "patient": "158522",
+  "question": "What is the patient's past medical history?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient had trauma to his right eye when he was 14.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "His past history showed stable vision of 20 / 40 since trauma.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "His past medical records from another hospital demonstrated trauma to his right eye.",
+    "sources": [
+     "C10"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C3",
+   "N1",
+   "N8"
+  ],
+  "seconds": {
+   "search": 0.043,
+   "total": 4.11
+  }
+ },
+ {
+  "patient": "158522",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.097,
+   "total": 3.31
+  }
+ }
+]

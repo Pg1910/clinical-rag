@@ -1,0 +1,94 @@
+[
+ {
+  "patient": "152076",
+  "question": "What did the Serological investigations show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Serological investigations showed a negative report for venereal diseases.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C8",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.015,
+   "total": 1.92
+  }
+ },
+ {
+  "patient": "152076",
+  "question": "What did the examination of the palate show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "On examination, there was a perforation measuring 2.5 cm × 2 cm.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C3",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 2.0
+  }
+ },
+ {
+  "patient": "152076",
+  "question": "Why was the palatal rotational flap surgery performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The palatal rotational flap was planned.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "N6",
+   "N8"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 1.94
+  }
+ },
+ {
+  "patient": "152076",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N1",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.017,
+   "total": 0.02
+  }
+ }
+]

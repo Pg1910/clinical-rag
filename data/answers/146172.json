@@ -1,0 +1,101 @@
+[
+ {
+  "patient": "146172",
+  "question": "What condition did the Imaging studies point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Imaging studies found that the catheter had migrated.",
+    "sources": [
+     "C11"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C11",
+   "N3",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.041,
+   "total": 2.34
+  }
+ },
+ {
+  "patient": "146172",
+  "question": "What did the x-rays and a computed tomography scan show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "X-rays and a computed tomography scan were subsequently taken.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "They found that the catheter fragment was still inside me.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C7",
+   "C8"
+  ],
+  "seconds": {
+   "search": 0.073,
+   "total": 3.12
+  }
+ },
+ {
+  "patient": "146172",
+  "question": "Why was surgical removal given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A surgical removal of the retained catheter was decided.",
+    "sources": [
+     "C12"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C12",
+   "N8"
+  ],
+  "seconds": {
+   "search": 0.046,
+   "total": 2.41
+  }
+ },
+ {
+  "patient": "146172",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N3",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.056,
+   "total": 0.06
+  }
+ }
+]

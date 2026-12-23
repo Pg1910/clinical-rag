@@ -1,0 +1,160 @@
+{
+ "patient": "155216",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with discomfort in the neck and lower back.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She experienced restriction of body movements.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She could not maintain an erect posture.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She would fall on either side while standing up.",
+     "sources": [
+      "C2"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "Her head was turned to the right and upwards.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "She required assistance in standing and walking.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Parents helped with daily chores.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She had been taking olanzapine tablets for four months.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has tardive dystonia.",
+     "sources": [
+      "N27"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Olanzapine is the likely offending agent.",
+     "sources": [
+      "N29"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Tetrabenazine was introduced at 75 mg per day.",
+     "sources": [
+      "N17"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient showed some response with improvement in movements.",
+     "sources": [
+      "N17"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Tests including MRI, serum and urine copper levels were performed.",
+     "sources": [
+      "N19"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Thyroid function tests were deranged and corrected.",
+     "sources": [
+      "N20"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "She exhibited a sideways bending of the back in the lumbar region.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "She kept her limbs in a specific position.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "Follow-up was arranged.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 14,
+  "removed": 3,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.266,
+  "model": 11.46,
+  "check": 0.176,
+  "total": 11.9
+ }
+}

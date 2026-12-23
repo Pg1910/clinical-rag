@@ -1,0 +1,161 @@
+{
+ "patient": "91779",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 49 years old female presented with a history of recurrent palpitations for last 10 years.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She had 5 hospitalizations in the last year due to palpitations.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Intravenous adenosine and verapamil terminated the tachyardia repeatedly.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A normal general physical and cardiovascular examination was performed.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Her baseline ECG showed left bundle branch block with a normal PR interval.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The ECG during tachycardia showed a heart rate of 210 beats/min.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The TTE did not reveal any structural heart disease.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A planned electrophysiological study was for AVNRT.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Catheter manipulation caused complete heart block due to right bundle trauma.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient was diagnosed with a presumptive AVNRT.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Complete heart block was identified.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Temporary ventricular pacing was required during complete heart block.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was discharged after 48 hours with a plan for restudy.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Three 7 F sheaths were placed in the right femoral vein and one 6F in the right internal jugular vein.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Ablation was performed using a 7F 4 mm tip steerable catheter.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "She was non-diabetic and non-hypertensive.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "Angiogram revealed absent right superior vena cava and a hugely dilated coronary sinus.",
+   "reason": "negation",
+   "explanation": "The record says the opposite, or does not rule this out.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 15,
+  "removed": 2,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.18,
+  "model": 12.44,
+  "check": 0.023,
+  "total": 12.64
+ }
+}

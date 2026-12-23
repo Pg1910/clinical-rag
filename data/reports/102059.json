@@ -1,0 +1,155 @@
+{
+ "patient": "102059",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with sudden onset back pain located at the mid thoracic area.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The pain was positively related to motion.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Neurologic changes, including weakness and sensory change, occurred the following day.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Motor power was grade IV on both legs.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Hypoesthesia was present below the level of the xiphoid process.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A T8 acute compression fracture with cord compression was identified.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "All laboratory tests, including tumor markers, were within normal limits.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Chest and abdominal CT scans showed no mass lesions.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was able to walk with the aid of a cane.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was taking anti-arrhythmic medications for a year.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has a T8 pathologic fracture with spinal cord compression.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "An early spine surgery of T8 decompression and stabilization was planned.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "No steroid therapy was performed during the preoperative period.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Postoperative neurologic examination showed no change.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "MRI revealed a high signal change at the T8 level.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "Further systemic workups, including whole body PET, were planned.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.227,
+  "model": 15.45,
+  "check": 0.017,
+  "total": 15.69
+ }
+}

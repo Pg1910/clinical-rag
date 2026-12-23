@@ -1,0 +1,129 @@
+[
+ {
+  "patient": "88707",
+  "question": "What did the clinical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The clinical examination showed volume loss along the entire inferior aspect of her left breast.",
+    "sources": [
+     "N9"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "The examination revealed a firm palpable mass, measuring 6.5 × 3.0 × 2.5 cm.",
+    "sources": [
+     "N10"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "She had slight downward tilting of her left nipple and areolar complex.",
+    "sources": [
+     "N9"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C9",
+   "C8",
+   "N10"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 4.04
+  }
+ },
+ {
+  "patient": "88707",
+  "question": "Why was the left breast biopsy performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Seven years prior, she had a left breast biopsy of a palpable mass.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "She had a repeat left breast biopsy one year prior to her current presentation.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Previous biopsies showed dense fibrous stroma and fibrocystic changes.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A later biopsy revealed hyperplastic fibrosis, consistent with fibromatosis.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N8",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.017,
+   "total": 4.02
+  }
+ },
+ {
+  "patient": "88707",
+  "question": "Where was the pain located?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient reports worsening pain in her left breast.",
+    "sources": [
+     "C6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N8",
+   "C1"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 2.21
+  }
+ },
+ {
+  "patient": "88707",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.015,
+   "total": 0.02
+  }
+ }
+]

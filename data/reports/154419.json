@@ -1,0 +1,156 @@
+{
+ "patient": "154419",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient was admitted due to pain in her stomach a few weeks prior.",
+     "sources": [
+      "C2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reported she couldn't eat properly.",
+     "sources": [
+      "C2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s previous doctor reported normal chemistry levels.",
+     "sources": [
+      "C3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A CT scan revealed a 5x4 cm septated cystic tumor.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The patient heard that the tumor was benign.",
+     "sources": [
+      "C5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Routine chemistry and tumor marker levels were normal.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An abdominal CT scan and EUS showed a 5x4 cm tumor.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "There was no mural nodule or calcification within the tumor.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Approximately 800 mL of blood loss was observed during the surgery.",
+     "sources": [
+      "N5",
+      "N7"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has a benign mucinous cystic tumor of the pancreas.",
+     "sources": [
+      "C5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Concomitant segmental resection of splenic vessels was performed.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The total operation time was approximately 480 minutes.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient recovered without complications.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She returned to an oral diet on the second postoperative day.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was discharged on the fifth day post-operation.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The operation utilized a robotic laparoscopic distal pancreatectomy.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 2
+ },
+ "seconds": {
+  "search": 0.171,
+  "model": 12.9,
+  "check": 0.012,
+  "total": 13.08
+ }
+}

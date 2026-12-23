@@ -1,0 +1,94 @@
+[
+ {
+  "patient": "119479",
+  "question": "What condition did the Muscle biopsy point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient was diagnosed with spinal muscular atrophy through muscle biopsy.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C3",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.06
+  }
+ },
+ {
+  "patient": "119479",
+  "question": "What dose of local anesthesia was given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "1 mL 0.5% levobupivacaine was injected on each side of the TMJ.",
+    "sources": [
+     "N8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "N7",
+   "C10"
+  ],
+  "seconds": {
+   "search": 0.02,
+   "total": 2.25
+  }
+ },
+ {
+  "patient": "119479",
+  "question": "What was the patient's condition at discharge?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient was able to voluntarily open his mouth.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "C14"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 1.88
+  }
+ },
+ {
+  "patient": "119479",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.031,
+   "total": 0.03
+  }
+ }
+]

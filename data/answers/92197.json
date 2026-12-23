@@ -1,0 +1,51 @@
+[
+ {
+  "patient": "92197",
+  "question": "Where was the hypoplastic limbs located?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The superior limb was laterally attached to the chest wall.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The lower limb was attached to the chest wall.",
+    "sources": [
+     "C7"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N9",
+   "C18"
+  ],
+  "seconds": {
+   "search": 0.017,
+   "total": 2.66
+  }
+ },
+ {
+  "patient": "92197",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.018,
+   "total": 0.02
+  }
+ }
+]

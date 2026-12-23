@@ -1,0 +1,101 @@
+[
+ {
+  "patient": "92105",
+  "question": "What did the X-ray show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "X rays revealed a fracture above the dynamic condylar screw at the plate bone interface.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Radiographs revealed a fracture of the femur at the new peri implant region.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C6",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.03,
+   "total": 3.11
+  }
+ },
+ {
+  "patient": "92105",
+  "question": "What did the femoral neck radiograph show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient’s femoral neck radiograph revealed an osteoporosis grading of 3 according to Singh’s classification.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C10",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.031,
+   "total": 2.2
+  }
+ },
+ {
+  "patient": "92105",
+  "question": "Why was compression of the fracture given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient was advised to compress the fracture at a rate of 1 mm per day.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "N1",
+   "C14"
+  ],
+  "seconds": {
+   "search": 0.031,
+   "total": 2.25
+  }
+ },
+ {
+  "patient": "92105",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.041,
+   "total": 0.04
+  }
+ }
+]

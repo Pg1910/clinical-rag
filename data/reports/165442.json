@@ -1,0 +1,154 @@
+{
+ "patient": "165442",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 35-year-old male farmer was admitted to general surgery for open abdominal wounds.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He sustained full thickness burn wounds on the right scapula, upper limb, and abdomen.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced intestinal perforation and prolapse of intestinal loops.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He was initially managed with intravenous fluids and antibiotics.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient developed an enterocutaneous fistula that resolved over 8 weeks.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Catheter drains were placed through open abdominal wounds.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Necrosis of burned skin and muscle was present over the right shoulder and abdomen.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A thorough debridement and split skin grafting were performed.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A skin graft was applied to the abdomen.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was discharged after 18 days.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": []
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "A ventral hernia developed 4 months post-discharge.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Reconstruction of the abdominal wall with synthetic mesh and flap cover was planned.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient is in follow-up 18 months post-reconstruction.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "There is no ventral hernia and the abdominal wall is intact.",
+     "sources": [
+      "N9",
+      "N6"
+     ],
+     "corrected": true
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient had complex burn injuries and associated complications.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Diagnosis"
+  },
+  {
+   "text": "The patient reports satisfaction with the final outcome.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 14,
+  "removed": 2,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.233,
+  "model": 13.62,
+  "check": 0.01,
+  "total": 13.86
+ }
+}

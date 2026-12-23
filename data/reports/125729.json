@@ -1,0 +1,152 @@
+{
+ "patient": "125729",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 32-year-old woman presented with severe left calf pain for the past 10 years.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The pain was constant and worsened with standing, walking, or menstruation.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Elevating the leg provided relief, and massaging the calf muscles helped.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Pain was limited to the medial side of the left calf.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Physical examination revealed tenderness on the medial side of the left calf.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Muscle strength and sensation were intact.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Conventional radiography showed mottled calcifications in the left calf muscles.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The diagnosis was intramuscular hemangioma with fatty overgrowth.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The patient was referred to an orthopedic surgeon for excisional biopsy.",
+     "sources": [
+      "C15"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Pathologic findings confirmed the diagnosis of intramuscular hemangioma.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Within one month, the patient reported 90% pain relief.",
+     "sources": [
+      "C16"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She discontinued pain medications and resumed mountain hiking.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient reported trying many medications without significant pain relief.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "She had tried acupuncture and Korean herbal medications unsuccessfully.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "Deep tendon reflexes were normal bilaterally.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The biopsy revealed a 6x6x4 cm mass in the soleus muscle.",
+   "reason": "number",
+   "explanation": "A number in this statement is not in the record it cites.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 12,
+  "removed": 4,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.174,
+  "model": 11.6,
+  "check": 0.01,
+  "total": 11.78
+ }
+}

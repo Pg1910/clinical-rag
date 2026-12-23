@@ -1,0 +1,128 @@
+{
+ "patient": "76644",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 22 years old female patient presented with facial disfigurement on the left side of the face for 14 years.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced limited mouth opening gradually over time.",
+     "sources": [
+      "N3",
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s medical and family history was non contributory.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The patient was conscious, oriented, and had stable vital signs.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "There was marked facial asymmetry noted on the left side of the face.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The skin on the left side was flattening, hyperpigmented, and parchment-like.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient showed loss of underlying fat, muscle, and subcutaneous tissue.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The lips on the affected side were thinning with exposed teeth.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "A preliminary diagnosis of hemifacial atrophy of the left side of the face was made.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A final diagnosis of Parry Romberg Syndrome was established.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Dental and reconstructive plastic surgery using autologous fat transplant was considered.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was scheduled for a follow-up appointment in two weeks.",
+     "sources": [
+      "C17"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 12,
+  "kept": 12,
+  "removed": 0,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.17,
+  "model": 12.32,
+  "check": 0.008,
+  "total": 12.5
+ }
+}

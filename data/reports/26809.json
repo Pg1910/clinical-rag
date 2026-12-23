@@ -1,0 +1,148 @@
+{
+ "patient": "26809",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The baby presented with dyspnea and fever.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Examination revealed decreased air entry on the left side.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The mother reported a similar family history.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She had no cough or chest pain.",
+     "sources": [
+      "C4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A chest radiograph showed consolidation and air-filled bowel loops.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An ultrasound identified an intrathoracic kidney.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A CT confirmed a left diaphragmatic defect.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Herniated bowel was reduced into the abdominal cavity.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The kidney was encased in Gerota's fascia.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The baby has a left-sided diaphragmatic hernia.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The hernia was repaired using a camera technique.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The baby’s recovery was uneventful with extubation within 24 hours.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A renal ultrasound scan showed a correctly positioned kidney.",
+     "sources": [
+      "C21"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She was discharged on day 5 postoperatively.",
+     "sources": [
+      "C22"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Follow-up renal ultrasound scans showed normal kidneys.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 15,
+  "kept": 15,
+  "removed": 0,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.179,
+  "model": 13.02,
+  "check": 0.009,
+  "total": 13.21
+ }
+}

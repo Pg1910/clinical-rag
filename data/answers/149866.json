@@ -1,0 +1,121 @@
+[
+ {
+  "patient": "149866",
+  "question": "What condition did the Imaging point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The imaging showed evidence of fibrous dysplastic lesions in the left tibia.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C8",
+   "N4",
+   "N13"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 2.01
+  }
+ },
+ {
+  "patient": "149866",
+  "question": "What did the clinical findings show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Clinical findings were consistent with coxa vara deformity of bilateral hips.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Imaging showed fibrous dysplastic lesions in the shaft of the left tibia.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Magnetic resonance scanning showed fibrous dysplasia of the proximal femur shaft.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "There was a sub-capital fracture of femur neck.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N6",
+   "C8"
+  ],
+  "seconds": {
+   "search": 0.041,
+   "total": 5.02
+  }
+ },
+ {
+  "patient": "149866",
+  "question": "Why was surgical correction of deformity given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "It was decided to correct the deformity to realign the head, neck, and shaft.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [
+   {
+    "text": "The procedure aims to achieve valgus at the neck-shaft region.",
+    "reason": "name",
+    "explanation": "This names something that is nowhere in the patient's record."
+   }
+  ],
+  "closest": [
+   "N7",
+   "C13",
+   "C11"
+  ],
+  "seconds": {
+   "search": 0.024,
+   "total": 2.8
+  }
+ },
+ {
+  "patient": "149866",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.029,
+   "total": 0.03
+  }
+ }
+]

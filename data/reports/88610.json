@@ -1,0 +1,160 @@
+{
+ "patient": "88610",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient is a 27 year old female runner.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She sustained a right ankle inversion sprain.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The sprain occurred during a rainstorm.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "At 2 weeks post injury, she reported 60% of her optimum function.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "At 8 weeks post injury, she reported 95% pain-free running.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "EMG recordings were taken of the gluteus maximus, erector spinae, and hamstring muscles.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The EMG signal was rectified, smoothed, and bias removed.",
+     "sources": [
+      "N20"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has a right ankle sprain.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The study investigated the influence of the ankle injury on muscle activation timing.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The patient was encouraged to perform weight bearing and range of motion exercises.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She was running within two weeks of the injury.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She reported 95% pain-free running at 8 weeks.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The testing protocol was identical across three experimental days.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The EMG data was processed to determine muscle activation order.",
+     "sources": [
+      "N15"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "X-rays revealed no fractures of the right ankle.",
+   "reason": "negation",
+   "explanation": "The record says the opposite, or does not rule this out.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The patient is 167 cm tall and weighs 58 kg.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The PLE extension test was performed repeatedly.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 14,
+  "removed": 3,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.163,
+  "model": 13.18,
+  "check": 0.022,
+  "total": 13.37
+ }
+}

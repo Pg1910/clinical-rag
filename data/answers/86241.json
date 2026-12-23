@@ -1,0 +1,136 @@
+[
+ {
+  "patient": "86241",
+  "question": "What did the Echocardiography show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Echocardiography showed a normal left ventricle.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Echocardiography showed dilated right-sided chambers.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Echocardiography showed supravalvular pulmonic stenosis.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C9",
+   "C10"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 3.0
+  }
+ },
+ {
+  "patient": "86241",
+  "question": "What did the physical examination at the emergency department show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The pulse rate was 86 beats/min at the emergency department.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The respiratory rate was 18/min.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Blood pressure was 135/80 mm Hg.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "There was a continuous murmur in the left sternal and pulmonic area.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N4",
+   "C6"
+  ],
+  "seconds": {
+   "search": 0.019,
+   "total": 4.4
+  }
+ },
+ {
+  "patient": "86241",
+  "question": "Why was the left thoracotomy via femorofemoral bypass performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient underwent left thoracotomy via femorofemoral bypass.",
+    "sources": [
+     "N9"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A large pseudoaneurysm of distal aortic arch was detected.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N9",
+   "C14",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.027,
+   "total": 2.75
+  }
+ },
+ {
+  "patient": "86241",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 2.16
+  }
+ }
+]

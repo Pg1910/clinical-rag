@@ -1,0 +1,115 @@
+[
+ {
+  "patient": "92167",
+  "question": "What did the ureteroscopy show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "An ureteroscopy on both ureteric sides were performed with special emphasis on the right ureter.",
+    "sources": [
+     "C10"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Nothing suspicious was found during the ureteroscopy.",
+    "sources": [
+     "C10"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C10",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.94
+  }
+ },
+ {
+  "patient": "92167",
+  "question": "How did the patient respond to blood transfusion?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "After adequate blood transfusion and fluid replacement, the patient made a rapid and unremarkable recovery.",
+    "sources": [
+     "C20"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient needed a blood transfusion of 6 units, correct?",
+    "sources": [
+     "C14"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C14",
+   "C20"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 2.72
+  }
+ },
+ {
+  "patient": "92167",
+  "question": "What was the outcome of the nephrectomy of the right kidney?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The indication for nephrectomy of the suspicious right side was set and performed.",
+    "sources": [
+     "C15"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient lost his right kidney.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "N7",
+   "C15"
+  ],
+  "seconds": {
+   "search": 0.033,
+   "total": 2.82
+  }
+ },
+ {
+  "patient": "92167",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.041,
+   "total": 4.24
+  }
+ }
+]

@@ -1,0 +1,160 @@
+{
+ "patient": "123768",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 55-year-old female presented with a painful swelling in the left eye.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The swelling had been gradually increasing in size for 8 months.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She experienced dull continuous pain in the eye and periorbital area.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Progressive diminution of vision occurred over 6 months.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s left eye is completely blind.",
+     "sources": [
+      "C3"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "An intraorbital mass was visible protruding from the left eye.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Proptosis with a stretched out sclera was seen.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The cornea was barely visible through the widened palpebral aperture.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The conjunctiva tissue was hyperemic.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "Differential diagnoses included metastatic carcinoma, astrocytoma, and adult-onset retinoblastoma.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "A FNAC was done using a 22-gauze needle.",
+     "sources": [
+      "N14"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Giemsa-stained smears showed small, round cells in clusters and rosettes.",
+     "sources": [
+      "N14"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "PAS positive granules were seen in the cytoplasm of tumor cells.",
+     "sources": [
+      "N15"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was prescribed medicines and a follow-up appointment was scheduled.",
+     "sources": [
+      "C13"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "Dilated blood vessels covered the exposed part of the eyeball.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "Retinoblastoma was considered the most likely diagnosis.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Diagnosis"
+  },
+  {
+   "text": "A follow-up appointment was scheduled in one week.",
+   "reason": "number",
+   "explanation": "A number in this statement is not in the record it cites.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 14,
+  "removed": 3,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.172,
+  "model": 12.03,
+  "check": 0.016,
+  "total": 12.22
+ }
+}

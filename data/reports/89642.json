@@ -1,0 +1,154 @@
+{
+ "patient": "89642",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with swelling of the right leg.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He reported loss of sensation on the dorsolateral aspect of the right foot.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient had a history of a proven pulmonary embolus.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A VQ scan confirmed the diagnosis of pulmonary embolus.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced swelling of the right knee and lower thigh.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A large mass was found in the right popliteal fossa.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s INR was 2.6.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The duplex scan revealed ectatic iliacs and an aorta of 3.4 cms.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient had a ruptured pseudo aneurysm.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "A PTFE graft was placed inlay.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The aneurysm sac was packed and removed at 48 hours.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Full anticoagulation was continued.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient made an uneventful recovery.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The veins were of small diameter.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": true
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The right popliteal artery measured 12 cms in diameter.",
+   "reason": "side",
+   "explanation": "The side of the body does not match the record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The left popliteal artery measured 6 cms in diameter.",
+   "reason": "side",
+   "explanation": "The side of the body does not match the record.",
+   "section": "Examination and tests"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 14,
+  "removed": 2,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.17,
+  "model": 13.66,
+  "check": 0.013,
+  "total": 13.84
+ }
+}

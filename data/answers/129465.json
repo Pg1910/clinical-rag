@@ -1,0 +1,116 @@
+[
+ {
+  "patient": "129465",
+  "question": "What did the Abdominal computed tomography (CT) scanning show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Abdominal CT revealed a solid hepatic lesion at segments VI and VII measuring 7 cm in diameter.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A 1 cm calcified lesion was seen at the tail of the pancreas (, left).",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N14",
+   "C5"
+  ],
+  "seconds": {
+   "search": 0.035,
+   "total": 3.12
+  }
+ },
+ {
+  "patient": "129465",
+  "question": "What did the physical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A solid mass was recognized at hepatic segments VI and VII measuring 7 cm.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A 1 cm calcified lesion was found at the tail of the pancreas (, left).",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C15",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.036,
+   "total": 3.45
+  }
+ },
+ {
+  "patient": "129465",
+  "question": "Why was anastrozole given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Anastrozole was prescribed to her for 5 years.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.044,
+   "total": 2.17
+  }
+ },
+ {
+  "patient": "129465",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Anastrozole was prescribed to her for 5 years.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.028,
+   "total": 2.08
+  }
+ }
+]

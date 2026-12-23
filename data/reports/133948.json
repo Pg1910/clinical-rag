@@ -1,0 +1,156 @@
+{
+ "patient": "133948",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with pain and restricted range of motion in the left hip for two months.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Gait disturbance was present secondary to left hip pain.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient complained of pain and limited ROM in the contralateral hip joint one year after the initial surgery.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reported intensifying feelings of helplessness and central obesity over three months.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Anteroposterior view of the left hip showed sclerosis and collapse of the femoral head.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The MRI scan revealed increased joint fluid and bone marrow edema in the left hip.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Femoral head necrosis was detected on the contralateral side.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "One year after the second surgery, a 2.5 cm benign adrenal adenoma was detected via CT.",
+     "sources": [
+      "N9",
+      "N5"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient was diagnosed with idiopathic osteonecrosis of the femoral head.",
+     "sources": [
+      "C8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was diagnosed with Cushing's syndrome.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The patient was discharged three weeks after the first THA in good condition.",
+     "sources": [
+      "C9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A second THA was performed one year after the first THA.",
+     "sources": [
+      "C11"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was discharged in good condition after the second surgery.",
+     "sources": [
+      "C9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Laparoscopic partial adrenalectomy was performed to remove the adrenal adenoma.",
+     "sources": [
+      "N13",
+      "N9"
+     ],
+     "corrected": true
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "A 24-hour urine free cortisol level was elevated at 394.3 µg/day.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The patient underwent the first total hip arthroplasty (THA).",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 14,
+  "removed": 2,
+  "corrected": 2
+ },
+ "seconds": {
+  "search": 0.158,
+  "model": 14.68,
+  "check": 0.023,
+  "total": 14.86
+ }
+}

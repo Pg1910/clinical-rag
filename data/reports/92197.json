@@ -1,0 +1,141 @@
+{
+ "patient": "92197",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A six year-old boy presented with a congenital anomaly of two upper limbs on the right side.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The boy is experiencing trouble using his right arm.",
+     "sources": [
+      "C3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The upper limb is 7 cm shorter than the opposite limb.",
+     "sources": [
+      "C5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The superior limb articulates with the shoulder joint.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The inferior limb is laterally attached to the chest wall.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Both limbs on the right side are hypoplastic compared to the left.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The superior limb is 33 cm in length from the shoulder joint.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The inferior limb is 18 cm from the attachment with the chest wall.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has a congenital anomaly of the right upper limb.",
+     "sources": [
+      "C14"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "An X-ray, color Doppler, and MR Angiography were performed.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The scapula on the right side is hypoplastic.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Duplicated subclavian vessels arise from the infraclavicular level.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An encircling incision was made and the neurovascular pedicle was mobilized.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The inferior limb was transferred to the superior forearm.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 14,
+  "kept": 14,
+  "removed": 0,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.242,
+  "model": 13.73,
+  "check": 0.013,
+  "total": 13.99
+ }
+}

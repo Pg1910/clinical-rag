@@ -1,0 +1,108 @@
+[
+ {
+  "patient": "125659",
+  "question": "What condition did the Cerebral angiography point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Cerebral angiography showed a fusiform giant aneurysm, with an irregular contour, involving the basilar trunk.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C8",
+   "N12"
+  ],
+  "seconds": {
+   "search": 0.024,
+   "total": 2.24
+  }
+ },
+ {
+  "patient": "125659",
+  "question": "What did the neurologic examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Neurologic examination revealed a 6th cranial nerve palsy on the right side.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Increased deep tendon reflexes were noted in the four extremities.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C6",
+   "N13"
+  ],
+  "seconds": {
+   "search": 0.02,
+   "total": 2.52
+  }
+ },
+ {
+  "patient": "125659",
+  "question": "Why was endovascular embolization given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A high-flow bypass from the external carotid artery to the middle cerebral artery was performed.",
+    "sources": [
+     "C11"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Fourteen detachable platinum coils with a total length of 155 cm were deployed.",
+    "sources": [
+     "N10"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "N11",
+   "C11"
+  ],
+  "seconds": {
+   "search": 0.033,
+   "total": 3.23
+  }
+ },
+ {
+  "patient": "125659",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 0.02
+  }
+ }
+]

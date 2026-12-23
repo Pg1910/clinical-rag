@@ -1,0 +1,155 @@
+{
+ "patient": "89329",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient was a 9 year-old female with a one year history of pain and swelling about her left knee.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Symptoms were related to a fall experienced by the patient.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient had been seen in her local emergency room by her family physician with no diagnosis or treatment.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Approximately one month prior to her representation, she was struck in the left knee by a basketball.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She developed worsening pain and was noted to have a valgus posture of both lower extremities.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The left knee had no effusion but was hypersensitive to light touch.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "There was soft tissue swelling just below the knee on the lateral aspect.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Plain films were normal.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An MR revealed an apparent meniscal cyst in the lateral aspect of the left knee.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A biopsy of the cystic structure revealed a high-grade synovial cell sarcoma.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient was diagnosed with a high-grade synovial cell sarcoma.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Amputation was offered by the local care team.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was referred to St. Jude Children's Hospital for further evaluation and treatment.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "At the time of her evaluation, there was a well healed scar with no excessive swelling.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Mild tenderness was present on the lateral aspect of her left knee.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Imaging studies showed abnormality at the site of prior surgery, equivocal for residual tumor.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 16,
+  "kept": 16,
+  "removed": 0,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.179,
+  "model": 13.69,
+  "check": 0.01,
+  "total": 13.88
+ }
+}

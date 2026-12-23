@@ -1,0 +1,101 @@
+[
+ {
+  "patient": "18630",
+  "question": "What did the Angiography show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Initial angiography revealed an arteriovenous fistula and aneurysm filling from the right internal iliac artery.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C21",
+   "C20"
+  ],
+  "seconds": {
+   "search": 0.034,
+   "total": 2.02
+  }
+ },
+ {
+  "patient": "18630",
+  "question": "What did the hemoglobin level show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Her hemoglobin was 4.8 g/dL.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "C18",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.031,
+   "total": 2.05
+  }
+ },
+ {
+  "patient": "18630",
+  "question": "Why was erythrocyte suspension given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient received 15 units of erythrocyte suspension until the completion of the second procedure.",
+    "sources": [
+     "N9"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient was administered 4 units of erythrocyte suspension.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N9",
+   "N6",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.024,
+   "total": 2.68
+  }
+ },
+ {
+  "patient": "18630",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 0.02
+  }
+ }
+]

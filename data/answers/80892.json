@@ -1,0 +1,115 @@
+[
+ {
+  "patient": "80892",
+  "question": "What condition did the Muscle biopsy point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The muscle biopsy reportedly confirmed a type of muscular dystrophy.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C3",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 2.5
+  }
+ },
+ {
+  "patient": "80892",
+  "question": "What did the clinical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A clinical examination demonstrated thinness and bilateral upper extremity muscle atrophy.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The examination revealed severe asymmetric focal segmental atrophy of forearm muscles.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "He had preserved and prominent bilateral brachioradialis muscles.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient reported left upper arm intermittent mild pressure pain.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "N7",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.079,
+   "total": 5.12
+  }
+ },
+ {
+  "patient": "80892",
+  "question": "When did the weakness and difficulty using right upper extremity start?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "He had initially developed sudden weakness and difficulty using his right upper extremity at the age of 16 years.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N8",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.028,
+   "total": 2.33
+  }
+ },
+ {
+  "patient": "80892",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N6",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.029,
+   "total": 1.23
+  }
+ }
+]

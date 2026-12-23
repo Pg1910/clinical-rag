@@ -1,0 +1,99 @@
+[
+ {
+  "patient": "126294",
+  "question": "What did the Liver function tests show?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [
+   {
+    "text": "The liver function tests were normal, according to the doctor.",
+    "reason": "name",
+    "explanation": "This names something that is nowhere in the patient's record."
+   }
+  ],
+  "closest": [
+   "C14",
+   "N1",
+   "N10"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 2.33
+  }
+ },
+ {
+  "patient": "126294",
+  "question": "How did the patient respond to discontinuation of dietary supplements?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "She agreed to stop all supplements except calcium, vitamin D, and one multivitamin a day.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C7",
+   "N7",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.035,
+   "total": 2.17
+  }
+ },
+ {
+  "patient": "126294",
+  "question": "What is the patient's past medical history?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient has a history of a large goiter.",
+    "sources": [
+     "C2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient has a history of liver function abnormalities.",
+    "sources": [
+     "C2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C2",
+   "N1",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.031,
+   "total": 2.37
+  }
+ },
+ {
+  "patient": "126294",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.024,
+   "total": 0.02
+  }
+ }
+]

@@ -1,0 +1,108 @@
+[
+ {
+  "patient": "92709",
+  "question": "What did the Diagnostic laparoscopy show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The laparoscopy revealed a large perforated tumour at the hepatic flexure with ascites and peritoneal tumour nodules.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C9",
+   "C6"
+  ],
+  "seconds": {
+   "search": 0.017,
+   "total": 1.95
+  }
+ },
+ {
+  "patient": "92709",
+  "question": "What did the clinical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The examination showed I was anemic.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The examination showed a tender mass in my right upper quadrant.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C3",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 2.79
+  }
+ },
+ {
+  "patient": "92709",
+  "question": "How did the patient respond to intravenous antibiotics?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Intravenous antibiotics were given.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient improved with them.",
+    "sources": [
+     "C5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "C5"
+  ],
+  "seconds": {
+   "search": 0.02,
+   "total": 2.42
+  }
+ },
+ {
+  "patient": "92709",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.018,
+   "total": 0.02
+  }
+ }
+]

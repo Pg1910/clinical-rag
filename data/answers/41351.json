@@ -1,0 +1,122 @@
+[
+ {
+  "patient": "41351",
+  "question": "Why was antibiotics given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Antibiotics were used to treat the infection of his endocardial pacing system.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C4",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.029,
+   "total": 2.64
+  }
+ },
+ {
+  "patient": "41351",
+  "question": "Why was the surgical implantation of a new epicardial pacing system performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "He was referred for surgical implantation due to subclavian vein stenosis.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A right subcostal incision created a pocket in the right rectus muscle.",
+    "sources": [
+     "N8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N2",
+   "C5"
+  ],
+  "seconds": {
+   "search": 0.028,
+   "total": 2.75
+  }
+ },
+ {
+  "patient": "41351",
+  "question": "What is the patient's past medical history?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "His past medical history was mild dilated cardiomyopathy.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "He has ventricular tachycardia.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "He has biventricular endocardial pacing.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "He had previous implantations via the right subclavian vein.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C3",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.028,
+   "total": 4.43
+  }
+ },
+ {
+  "patient": "41351",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.033,
+   "total": 0.03
+  }
+ }
+]

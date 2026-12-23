@@ -1,0 +1,108 @@
+[
+ {
+  "patient": "83928",
+  "question": "What condition did the Helicobacter pylori stool antigen point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The Helicobacter pylori stool antigen was negative.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C14",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 1.99
+  }
+ },
+ {
+  "patient": "83928",
+  "question": "What did the esophagogastroduodenoscopy (egd) show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The esophagogastroduodenoscopy showed erythema and erosions in the gastric fundus.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "It also showed grade 1 reflux esophagitis.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The procedure found no evidence of active bleeding.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C13",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.029,
+   "total": 3.57
+  }
+ },
+ {
+  "patient": "83928",
+  "question": "Why was proton pump inhibitor infusion given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "He was started on proton pump inhibitor infusion because he had melena.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C12",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.019,
+   "total": 1.87
+  }
+ },
+ {
+  "patient": "83928",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 0.02
+  }
+ }
+]

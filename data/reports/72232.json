@@ -1,0 +1,155 @@
+{
+ "patient": "72232",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with recurrent knee pain over 1 year in both knees.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Severe pain in the left knee occurred in September 2016 for two weeks.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Pain increased with weight-bearing physical activity.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient denied any prior trauma before the knee pain onset.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient recalled a similar pain in the left knee in 2011.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Examination revealed severe tenderness on the medial knee with mild effusion.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Range of motion was moderately limited in the left knee.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The left knee MRI showed marrow edema/contusion on the medial femoral condyle.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The right knee MRI showed complete recovery of the medial tibial plateau bone marrow edema.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has medial femoral condyle marrow edema.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The patient was treated conservatively with NSAIDs and physiotherapy.",
+     "sources": [
+      "N14"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A cane was advised to minimize weight bearing.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "Vitamin D2 50,000 IU/week was prescribed.",
+     "sources": [
+      "N14"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Vitamin D levels were monitored and normalized after 12 weeks.",
+     "sources": [
+      "N14"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was referred to an orthopedic specialist.",
+     "sources": [
+      "C15"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The right knee MRI showed marrow edema on the lateral femoral condyle.",
+   "reason": "side",
+   "explanation": "The side of the body does not match the record.",
+   "section": "Examination and tests"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 2
+ },
+ "seconds": {
+  "search": 0.158,
+  "model": 14.01,
+  "check": 0.02,
+  "total": 14.19
+ }
+}

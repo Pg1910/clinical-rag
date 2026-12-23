@@ -1,0 +1,83 @@
+[
+ {
+  "patient": "159059",
+  "question": "When did the swelling start?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The swelling has been present since I was born.",
+    "sources": [
+     "C4"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C6",
+   "C5",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.034,
+   "total": 1.88
+  }
+ },
+ {
+  "patient": "159059",
+  "question": "What is the patient's past medical history?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The child was born at full term with normal delivery.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "There was no history of consanguineous marriage in the family.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "The patient had undergone examination of this condition at 8 months of age.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N3",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.034,
+   "total": 3.52
+  }
+ },
+ {
+  "patient": "159059",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.036,
+   "total": 0.04
+  }
+ }
+]

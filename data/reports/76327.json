@@ -1,0 +1,160 @@
+{
+ "patient": "76327",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient reports progressive fatigue and dyspnea on exertion over the past couple of months.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Her blood pressure is 148/66 mmHg.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An S4 and cannon A waves were noted on auscultation.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient has a very rare venous anomaly.",
+     "sources": [
+      "N17"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Cannon A waves were noted on JVP assessment.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Echocardiography showed normal left ventricular size and function.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "There were mild degenerative changes of the mitral and aortic valves.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient likely has age-related degenerative conduction disease.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Significant coronary artery disease is unlikely.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "A permanent pacemaker implant was arranged.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was brought to the operating theatre with informed consent.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Symptoms of fatigue and dyspnea resolved following device implant.",
+     "sources": [
+      "N16"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Further risk stratification for coronary artery disease is planned.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was monitored overnight in the cardiac telemetry unit.",
+     "sources": [
+      "N16"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "She denies angina, palpitations, syncope, or other associated symptoms.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "Her blood pressure is 148/66 mmHg with a pulse of 48 bpm.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "An S4 was heard on auscultation.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 14,
+  "removed": 3,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.172,
+  "model": 22.71,
+  "check": 0.015,
+  "total": 22.9
+ }
+}

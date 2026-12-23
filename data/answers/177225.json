@@ -1,0 +1,19 @@
+[
+ {
+  "patient": "177225",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N4",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.03,
+   "total": 0.03
+  }
+ }
+]

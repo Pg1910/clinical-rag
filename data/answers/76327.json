@@ -1,0 +1,107 @@
+[
+ {
+  "patient": "76327",
+  "question": "What condition did the Trans-thoracic echocardiography point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Trans-thoracic echocardiography displayed normal left ventricular size and function.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C9",
+   "N24"
+  ],
+  "seconds": {
+   "search": 0.036,
+   "total": 2.71
+  }
+ },
+ {
+  "patient": "76327",
+  "question": "What did the cardiovascular examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "She had an S4 on auscultation.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "She had cannon A waves on JVP assessment.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [
+   {
+    "text": "Her blood pressure was 148/66 mmHg with a pulse of 48 bpm.",
+    "reason": "name",
+    "explanation": "This names something that is nowhere in the patient's record."
+   }
+  ],
+  "closest": [
+   "N2",
+   "N1",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.037,
+   "total": 3.92
+  }
+ },
+ {
+  "patient": "76327",
+  "question": "Why was permanent pacemaker implant given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "She was arranged to have a permanent pacemaker implant for the symptomatic complete heart block.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "N16",
+   "N17"
+  ],
+  "seconds": {
+   "search": 0.036,
+   "total": 2.38
+  }
+ },
+ {
+  "patient": "76327",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.03,
+   "total": 2.31
+  }
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "patient": "49286",
+  "question": "What condition did the Contrast CT scan point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The contrast CT scan suggested an aortic dissection.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C5",
+   "C15",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.048,
+   "total": 2.58
+  }
+ },
+ {
+  "patient": "49286",
+  "question": "What did the abdominal ultrasound examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The abdominal ultrasound examination showed an AAA.",
+    "sources": [
+     "C14"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "C14",
+   "C18"
+  ],
+  "seconds": {
+   "search": 0.027,
+   "total": 1.8
+  }
+ },
+ {
+  "patient": "49286",
+  "question": "Why was the surgery on lumbar spine performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient underwent surgery owing to a traumatic lumbar fracture in 2013.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "C5"
+  ],
+  "seconds": {
+   "search": 0.036,
+   "total": 2.25
+  }
+ },
+ {
+  "patient": "49286",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N5",
+   "N1",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.032,
+   "total": 1.92
+  }
+ }
+]

@@ -1,0 +1,148 @@
+{
+ "patient": "119317",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with severe pain in the right temporomandibular joint (TMJ) region and right ear.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reported limitation in mouth opening and facial asymmetry.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s parents observed progressive enlargement of her right cheek.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced clicking in the left TMJ and headache on the right side.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s mouth opening was 12 mm and the tongue was asymmetrical.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The right side of the mandible was larger than the left side.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The outer contour of the right ear was slightly larger and differently shaped.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The nose was normal with no deviation and the chin was deviated to the right.",
+     "sources": [
+      "C3"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The lower lip on the right side was thicker with drooping of the corner of the mouth.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Radiographs confirmed enlargement of the right condyle, ramus, and mandible.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has hemifacial hypertrophy and fibrous hyperplasia.",
+     "sources": [
+      "N12"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Surgical recontouring of the right maxillary and mandibular bone was performed.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Condylectomy of the right condyle was performed, with a final size of 5 cm × 3 cm.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Mouth opening increased to 4 cm after the procedure.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was referred to an oral surgeon.",
+     "sources": [
+      "N12"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 15,
+  "kept": 15,
+  "removed": 0,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.218,
+  "model": 14.2,
+  "check": 0.04,
+  "total": 14.46
+ }
+}

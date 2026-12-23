@@ -1,0 +1,151 @@
+{
+ "patient": "92105",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient initially presented 3 months prior with a femur fracture in the supracondylar region.",
+     "sources": [
+      "C2"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The patient reported thigh pain three months post-injury.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Radiographs showed a fracture above the dynamic condylar screw.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reported pain in the peri implant area four months after revision.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s femoral neck radiograph showed an osteoporosis grading of 3.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A dynamic condylar screw assembly was used to fix the initial fracture.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "X-rays revealed a fracture above the plate bone interface.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A longer barrel plate was performed during revision surgery.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s femoral neck showed an osteoporosis grading of 3.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": []
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The screws were removed percutaneously with image intensifier control.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A reamed antegrade intramedullary nail was used to fix the fracture.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was ambulated on the first post operative day.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "Antegrade intramedullary nail fixation was used in the final procedure.",
+   "reason": "words",
+   "explanation": "The record does not say this in the passages it cites.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The patient has a chronic femur fracture with significant bone loss.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Diagnosis"
+  },
+  {
+   "text": "An invasive surgical approach was planned to minimize damage.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  },
+  {
+   "text": "Range of motion exercises were advised, with compression increasing by 1mm daily.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 12,
+  "removed": 4,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.164,
+  "model": 13.87,
+  "check": 0.009,
+  "total": 14.04
+ }
+}

@@ -1,0 +1,129 @@
+[
+ {
+  "patient": "117356",
+  "question": "What did the ct angiography show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "CT angiography did not show any evidence of a vascular malformation.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C4",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 1.81
+  }
+ },
+ {
+  "patient": "117356",
+  "question": "How did the patient respond to conservative management?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient was managed conservatively.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "She had improved in power in her left sided limbs which was now Grade 3-4/5.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "She was able to walk on her own with little support.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A MRI was performed that showed resolution of the hematoma.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C4",
+   "N2",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.023,
+   "total": 3.85
+  }
+ },
+ {
+  "patient": "117356",
+  "question": "Why was the surgical resection performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The arteriovenous malformation was resected with routine surgical steps.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A four vessel angiogram showed an arteriovenous malformation.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Post-operative angiogram showed excision of the arteriovenous malformation.",
+    "sources": [
+     "N8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "N3",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.019,
+   "total": 3.4
+  }
+ },
+ {
+  "patient": "117356",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 2.43
+  }
+ }
+]

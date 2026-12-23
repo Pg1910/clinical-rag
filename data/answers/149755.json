@@ -1,0 +1,129 @@
+[
+ {
+  "patient": "149755",
+  "question": "What did the Physical examination and radiographs show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Radiographs showed a distal third tibia fracture with a segmental piece of tibia which was comminuted.",
+    "sources": [
+     "C7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The fracture outline had a silhouetted appearance with good union on posterior and medial side.",
+    "sources": [
+     "N11"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The distal end appeared to be rounded with attempt to callus formation which is non bridging.",
+    "sources": [
+     "C11"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "N11",
+   "C11"
+  ],
+  "seconds": {
+   "search": 0.027,
+   "total": 4.2
+  }
+ },
+ {
+  "patient": "149755",
+  "question": "What did the radiographs show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The radiograph showed a silhouetted fracture outline with good union on posterior and medial side.",
+    "sources": [
+     "N11"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The segmental tibia fragment showed good union response at the proximal end.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The distal end appeared rounded with attempt to callus formation.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The fibula fracture was short oblique.",
+    "sources": [
+     "C7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N11",
+   "C11",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.024,
+   "total": 4.88
+  }
+ },
+ {
+  "patient": "149755",
+  "question": "When did the compound fracture and wound start?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The wound started immediately after the injury.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N3",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.017,
+   "total": 2.46
+  }
+ },
+ {
+  "patient": "149755",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N3",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.033,
+   "total": 0.03
+  }
+ }
+]

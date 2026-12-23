@@ -1,0 +1,129 @@
+[
+ {
+  "patient": "42234",
+  "question": "What condition did the Enhanced abdominal computed tomography (CT) point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The enhanced abdominal computed tomography (CT) revealed a 5 cm diameter cystic tumor in the pancreatic tail with fluid collection around it.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "C2"
+  ],
+  "seconds": {
+   "search": 0.036,
+   "total": 2.83
+  }
+ },
+ {
+  "patient": "42234",
+  "question": "What did the physical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The CT showed a 5 cm diameter cystic tumor in the pancreatic tail.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Microscopic examination verified a negative surgical margin.",
+    "sources": [
+     "C16"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The tumor ruptured, and the capsule ruptured.",
+    "sources": [
+     "C16"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C16",
+   "C3",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.042,
+   "total": 3.57
+  }
+ },
+ {
+  "patient": "42234",
+  "question": "How did the patient respond to conservative therapy?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Since the bleeding stopped by conservative therapy, she was referred to our hospital.",
+    "sources": [
+     "C7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The CT at our hospital showed the cystic tumor was 4 cm in diameter.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Laparoscopic enucleation was performed by using five trocars.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The pancreatic parenchyma was divided with the laparoscopic coagulating shears.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C7",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.037,
+   "total": 4.59
+  }
+ },
+ {
+  "patient": "42234",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N1",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.032,
+   "total": 2.18
+  }
+ }
+]

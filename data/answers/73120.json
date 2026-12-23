@@ -1,0 +1,101 @@
+[
+ {
+  "patient": "73120",
+  "question": "What condition did the MRI point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A CT scan evidenced a large high-flow intraosseous arteriovenous malformation.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C17",
+   "C10"
+  ],
+  "seconds": {
+   "search": 0.02,
+   "total": 2.11
+  }
+ },
+ {
+  "patient": "73120",
+  "question": "What did the ct scan of the cervicofacial area show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The CT scan evidenced a large high-flow intraosseous arteriovenous malformation extending from the right mandibular body to the homolateral pterygoid region and the infratemporal fossa.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C8",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.71
+  }
+ },
+ {
+  "patient": "73120",
+  "question": "Why was endovascular embolization given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A very large drainage vein was identified with radiological tests.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The embolization of this vein and the selective embolization of the main arterial vessels was carried out.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "N6",
+   "C13"
+  ],
+  "seconds": {
+   "search": 0.024,
+   "total": 2.85
+  }
+ },
+ {
+  "patient": "73120",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 0.02
+  }
+ }
+]

@@ -1,0 +1,129 @@
+[
+ {
+  "patient": "80176",
+  "question": "What condition did the Radiographs point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Radiographs showed a healed ulna nonunion.",
+    "sources": [
+     "N13"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "Radiographs showed an elbow arthrodesis at 90 degrees.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N13",
+   "N2",
+   "C7"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 2.47
+  }
+ },
+ {
+  "patient": "80176",
+  "question": "What did the physical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient was tender at the proximal ulna.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "His elbow was fused at 90 degrees.",
+    "sources": [
+     "C5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "He achieved 40 degrees of pronation and 60 degrees of supination.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "His motor and sensory exam was normal at the hand.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C4",
+   "N1",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.03,
+   "total": 3.7
+  }
+ },
+ {
+  "patient": "80176",
+  "question": "How did the patient respond to conservative treatment?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Conservative treatment was initiated for three months after the fall.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Motion through the nonunion site worsened during conservative treatment.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C9",
+   "N3",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 2.68
+  }
+ },
+ {
+  "patient": "80176",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 0.02
+  }
+ }
+]
