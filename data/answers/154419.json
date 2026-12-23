@@ -1,0 +1,122 @@
+[
+ {
+  "patient": "154419",
+  "question": "What did the Color doppler ultrasound scan show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A color doppler ultrasound scan obtained 14 days after surgery showed no evidence of splenic infarction.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The scan showed well preserved blood flow within the spleen.",
+    "sources": [
+     "N7",
+     "N1"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [
+   {
+    "text": "The scan showed no definitive peripancreatic fluid collection.",
+    "reason": "negation",
+    "explanation": "The record says the opposite, or does not rule this out."
+   }
+  ],
+  "closest": [
+   "N7",
+   "C15",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.03,
+   "total": 3.51
+  }
+ },
+ {
+  "patient": "154419",
+  "question": "What did the routine chemistry and tumor marker levels (ca 19-9, cea, ca 125) show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Routine chemistry and tumor marker levels were all within normal limits.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C3",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.01
+  }
+ },
+ {
+  "patient": "154419",
+  "question": "Why was the laparoscopic distal pancreatectomy with robotic assistance performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A 46-year-old female patient was admitted due to a cystic tumor.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The benign mucinous cystic tumor of the pancreas was the most favorable preoperative diagnosis.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "We performed a laparoscopic distal pancreatectomy on you.",
+    "sources": [
+     "C6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C6",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.034,
+   "total": 3.93
+  }
+ },
+ {
+  "patient": "154419",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.029,
+   "total": 0.03
+  }
+ }
+]

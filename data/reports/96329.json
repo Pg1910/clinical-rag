@@ -1,0 +1,161 @@
+{
+ "patient": "96329",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient is a 58-year-old male being evaluated for inguinal hernia repair.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He has a history of CAD with prior stenting of the left circumflex artery.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient has diabetes with an HbA1c of 5.7.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "His smoking history is 80 pack years.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He experienced a 37 kg unintentional weight loss over 6 months.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "An abdominal CT scan revealed severe atherosclerotic abdominal aortic disease.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The celiac and superior mesenteric arteries were occluded.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The inferior mesenteric artery had a 90% orifice stenosis.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Coronary angiography demonstrated significant left main and 3-vessel CAD.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Left ventricular function was preserved with no valvular heart disease.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has severe symptomatic carotid and mesenteric arterial disease.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "There is a high risk of neurological and mesenteric ischemic complications.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Left carotid endarterectomy was performed.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Combined CABG and mesenteric bypass were then performed.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was heparinized to achieve an ACT greater than 450 seconds.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "Surgical revascularization was planned for both vascular systems.",
+   "reason": "side",
+   "explanation": "The side of the body does not match the record.",
+   "section": "Treatment and follow-up"
+  },
+  {
+   "text": "Cardiopulmonary bypass was utilized during the combined procedure.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 15,
+  "removed": 2,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.228,
+  "model": 12.07,
+  "check": 0.024,
+  "total": 12.32
+ }
+}

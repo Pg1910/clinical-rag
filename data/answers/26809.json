@@ -1,0 +1,115 @@
+[
+ {
+  "patient": "26809",
+  "question": "What condition did the Computed tomography (CT) of thorax point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The CT of her thorax confirmed left-sided diaphragmatic defect with large and small bowel.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C9",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.018,
+   "total": 2.06
+  }
+ },
+ {
+  "patient": "26809",
+  "question": "What did the computed tomography (ct) of thorax show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A computed tomography (CT) of her thorax confirmed left-sided diaphragmatic defect.",
+    "sources": [
+     "C9"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C9",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 2.09
+  }
+ },
+ {
+  "patient": "26809",
+  "question": "Why was surgical repair given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient’s mother reported a similar condition in her sister.",
+    "sources": [
+     "N9"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The sister had open repair of a diaphragmatic hernia.",
+    "sources": [
+     "N9"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The intrathoracic kidney was reduced into the abdominal cavity.",
+    "sources": [
+     "N9"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A primary repair was achieved using sutures.",
+    "sources": [
+     "C17"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N9",
+   "N5",
+   "C17"
+  ],
+  "seconds": {
+   "search": 0.024,
+   "total": 4.25
+  }
+ },
+ {
+  "patient": "26809",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.035,
+   "total": 0.04
+  }
+ }
+]

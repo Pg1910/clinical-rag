@@ -1,0 +1,160 @@
+{
+ "patient": "194092",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "An 88-year-old male presented with a right groin bulge for 6 weeks.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He initially experienced sharp pain with the bulge.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He was concerned about a recurrent inguinal hernia.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient stated no inciting factors were recalled.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A 3 cm × 3 cm firm mass was palpable in the right groin.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The mass was located just lateral to the pubic tubercle.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A CT scan revealed a right inguinal hernia.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The appendix was present within the hernia sac.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient was diagnosed with a right inguinal hernia.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Surgical intervention was performed for hernia repair.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The appendix was stapled at its base.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A medium mesh plug was used to close the defect.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was discharged the same day with no complications.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A 2-week follow-up revealed no hernia recurrence.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient was currently asymptomatic.",
+   "reason": "words",
+   "explanation": "The record does not say this in the passages it cites.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "Preoperative lab results showed a WBC of 4.7 × 109/L.",
+   "reason": "words",
+   "explanation": "The record does not say this in the passages it cites.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "Appendicitis was suspected due to the appendix within the sac.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Diagnosis"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 14,
+  "removed": 3,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.231,
+  "model": 15.99,
+  "check": 0.021,
+  "total": 16.24
+ }
+}

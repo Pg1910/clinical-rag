@@ -1,0 +1,115 @@
+[
+ {
+  "patient": "96329",
+  "question": "What did the transthoracic echocardiography show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Left ventricular function was preserved by transthoracic echocardiography.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C9",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.019,
+   "total": 2.05
+  }
+ },
+ {
+  "patient": "96329",
+  "question": "Why was sublingual nitrates given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "He reported a 37 kg weight loss over 6 months, relieved by sublingual nitrates.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C3",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.42
+  }
+ },
+ {
+  "patient": "96329",
+  "question": "Why was the left carotid endarterectomy, combined cabg and mesenteric bypass performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The left carotid endarterectomy was performed.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Combined CABG and mesenteric bypass were performed on the fourth postoperative day.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Severe symptomatic carotid and mesenteric arterial disease was present.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "CABG was performed to reduce neurological and mesenteric ischemic complications.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "N6",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.055,
+   "total": 4.36
+  }
+ },
+ {
+  "patient": "96329",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 0.02
+  }
+ }
+]

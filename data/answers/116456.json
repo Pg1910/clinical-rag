@@ -1,0 +1,113 @@
+[
+ {
+  "patient": "116456",
+  "question": "What did the further imaging show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Further imaging showed a soft-tissue shadow with calcifications.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The soft-tissue shadow measured approximately 10 cm × 6 cm in size.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "It was not involving the mandible, but causing destruction of maxilla in the premolar region.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "C13",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.047,
+   "total": 3.99
+  }
+ },
+ {
+  "patient": "116456",
+  "question": "When did the growth in the mouth start?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [
+   {
+    "text": "The growth started 5 years before presentation.",
+    "reason": "words",
+    "explanation": "The record does not say this in the passages it cites."
+   }
+  ],
+  "closest": [
+   "N2",
+   "N4",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 1.97
+  }
+ },
+ {
+  "patient": "116456",
+  "question": "What is the patient's past medical history?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient had a road traffic accident 5 years ago.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient had injuries to his front teeth, lower lip, and left side of his face.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C3",
+   "C1",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.73
+  }
+ },
+ {
+  "patient": "116456",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.023,
+   "total": 0.02
+  }
+ }
+]

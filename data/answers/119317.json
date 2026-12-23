@@ -1,0 +1,136 @@
+[
+ {
+  "patient": "119317",
+  "question": "What did the extraoral examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The right side of the mandible was larger than the left side.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The right condyle, ramus, condylar neck, and mandible body were enlarged.",
+    "sources": [
+     "N8"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The right part of the tongue shows unilateral enlargement of fungiform papillae.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "There was hypertrophy of the right mandible, condyle, TMJ, zygomatic bone, petrous bone, and mastoid process.",
+    "sources": [
+     "N11"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N8",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 4.84
+  }
+ },
+ {
+  "patient": "119317",
+  "question": "Where was the clicking located?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient complained clicking in the left TMJ.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "The clicking was located in the left TMJ.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C3",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.012,
+   "total": 2.35
+  }
+ },
+ {
+  "patient": "119317",
+  "question": "What is the patient's past medical history?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient was born at full term by spontaneous vaginal delivery.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient reported no notable postnatal illness.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient’s mother reported a normal pregnancy.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.023,
+   "total": 3.17
+  }
+ },
+ {
+  "patient": "119317",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 2.36
+  }
+ }
+]

@@ -1,0 +1,155 @@
+{
+ "patient": "123006",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with an esthetic problem caused by scalp swelling, starting 1 year previously.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The swelling had gradually worsened over the most recent 6 months.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient stated the first surgery was performed under local anesthesia without guidance.",
+     "sources": [
+      "C4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She experienced increased swelling five months after the initial operation.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A painful mass lesion measuring 5 cm × 4 cm × 4 cm was found in the left parietal region.",
+     "sources": [
+      "C7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The neurological examination revealed normal findings.",
+     "sources": [
+      "C8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A cerebral MR angiography revealed a vascular mass lesion.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The lesion was supplied by the branches of the left external carotid artery.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Venous drainage of the lesion could not be clearly identified.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient was diagnosed with a vascular malformation at the scalp.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The patient underwent surgical treatment under general anesthesia.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The skin flap was removed with a horseshoe incision.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The vascular lesion was dissected and the malformation was revealed.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Initially, the supplying arteries of the lesion were closed.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The histopathological diagnosis was AVM.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "She reported no other symptoms besides the swelling.",
+   "reason": "words",
+   "explanation": "The record does not say this in the passages it cites.",
+   "section": "What the patient reported"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.258,
+  "model": 11.78,
+  "check": 0.012,
+  "total": 12.05
+ }
+}

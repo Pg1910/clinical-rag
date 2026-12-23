@@ -1,0 +1,122 @@
+[
+ {
+  "patient": "123006",
+  "question": "What condition did the cerebral MR angiography point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The cerebral MR angiography revealed a vascular mass lesion.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C9",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.033,
+   "total": 2.18
+  }
+ },
+ {
+  "patient": "123006",
+  "question": "What did the physical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The exam showed a painful mass lesion measuring 5 cm × 4 cm × 4 cm in the left parietal region at the vertex level.",
+    "sources": [
+     "C7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Her physical examination revealed a painful mass lesion measuring 5 cm × 4 cm × 4 cm in the left parietal region at the vertex level.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C7",
+   "N3",
+   "C8"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 3.41
+  }
+ },
+ {
+  "patient": "123006",
+  "question": "Why was surgical treatment given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Surgery was performed under general anesthesia.",
+    "sources": [
+     "C11"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The skin flap was removed with a horseshoe incision.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The lesion was completely removed along with its nidus.",
+    "sources": [
+     "N8"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The periosteum was cauterized with bipolar coagulation.",
+    "sources": [
+     "N8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 4.19
+  }
+ },
+ {
+  "patient": "123006",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 0.02
+  }
+ }
+]

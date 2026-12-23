@@ -1,0 +1,99 @@
+[
+ {
+  "patient": "89665",
+  "question": "What condition did the MRI scan point to?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C4",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.034,
+   "total": 2.57
+  }
+ },
+ {
+  "patient": "89665",
+  "question": "What did the clinical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The heart rate was 68 beats per minute regular.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Blood pressure was 130/70 mmHg in the right arm and 160/80 in the left.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Cardiac examination was normal.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Right lower limb pulses were absent.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C7",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.027,
+   "total": 4.88
+  }
+ },
+ {
+  "patient": "89665",
+  "question": "Where was the lower back pain, claudication-type pain located?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N4",
+   "C5"
+  ],
+  "seconds": {
+   "search": 0.029,
+   "total": 2.9
+  }
+ },
+ {
+  "patient": "89665",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N4",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.035,
+   "total": 0.03
+  }
+ }
+]

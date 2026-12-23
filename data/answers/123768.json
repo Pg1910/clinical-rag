@@ -1,0 +1,111 @@
+[
+ {
+  "patient": "123768",
+  "question": "What did the ophthalmological examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The ophthalmological examination of the right eye did not show any abnormality.",
+    "sources": [
+     "C11"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The fundus examination of the right eye was normal.",
+    "sources": [
+     "C11"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The intraocular tension of the right eye was also normal.",
+    "sources": [
+     "C11"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "N8",
+   "C11"
+  ],
+  "seconds": {
+   "search": 0.019,
+   "total": 3.61
+  }
+ },
+ {
+  "patient": "123768",
+  "question": "Why was eye drops and certain oral medicines given?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [
+   {
+    "text": "The patient was being treated with eye drops, 1.",
+    "reason": "number",
+    "explanation": "A number in this statement is not in the record it cites."
+   },
+   {
+    "text": "The patient was also being treated with certain oral medicines, 2.",
+    "reason": "number",
+    "explanation": "A number in this statement is not in the record it cites."
+   }
+  ],
+  "closest": [
+   "N3",
+   "C5",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.65
+  }
+ },
+ {
+  "patient": "123768",
+  "question": "Where was the diminution of vision located?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The diminution of vision was located in the left eye.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N4",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 1.96
+  }
+ },
+ {
+  "patient": "123768",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N1",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.024,
+   "total": 1.97
+  }
+ }
+]

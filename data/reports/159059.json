@@ -1,0 +1,155 @@
+{
+ "patient": "159059",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with pain in the right posterior teeth of the lower jaw.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A swelling was noted on the right side of the face since birth.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The swelling had increased gradually with age.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was born at full term with a normal delivery.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The tongue was hypertrophic on the right side.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The swelling extended from the zygomatic arch to the lower border of the mandible.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The swelling had a sponge-like consistency.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The nasolabial fold and right corner of the mouth were obliterated.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The MRI showed diffuse lipomatous tissue in the right cheek region.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has a carious mandibular deciduous second molar.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Premature eruption of teeth was present on the right side.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The patient was referred to a specialist in Oral Medicine and Radiology.",
+     "sources": [
+      "C17"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A CT scan showed a large, well-defined mass with multiple enhancing septae.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The right side of the mandible was larger than the left side.",
+     "sources": [
+      "N12"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The doctor will perform a further examination and take x-rays.",
+     "sources": [
+      "C13"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The serum chemistry revealed no abnormalities.",
+   "reason": "negation",
+   "explanation": "The record says the opposite, or does not rule this out.",
+   "section": "Examination and tests"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.162,
+  "model": 13.85,
+  "check": 0.013,
+  "total": 14.03
+ }
+}

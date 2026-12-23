@@ -1,0 +1,100 @@
+[
+ {
+  "patient": "171894",
+  "question": "What did the mri show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "An MRI showed a femoral pseudo-tumor (bone proliferation).",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C6",
+   "C2"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 2.04
+  }
+ },
+ {
+  "patient": "171894",
+  "question": "Why was intravenous antibiotic, irrigation and suction drainages given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Irrigation and suction drainages were given.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [
+   {
+    "text": "Intravenous antibiotic was given.",
+    "reason": "name",
+    "explanation": "This names something that is nowhere in the patient's record."
+   }
+  ],
+  "closest": [
+   "N4",
+   "N12",
+   "C7"
+  ],
+  "seconds": {
+   "search": 0.039,
+   "total": 2.76
+  }
+ },
+ {
+  "patient": "171894",
+  "question": "Why was the total left hip arthroplasty performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A revision total hip arthroplasty was performed due to severe osteoarthritis pain.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N1",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.44
+  }
+ },
+ {
+  "patient": "171894",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.024,
+   "total": 0.02
+  }
+ }
+]

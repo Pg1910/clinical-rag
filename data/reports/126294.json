@@ -1,0 +1,146 @@
+{
+ "patient": "126294",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient has a history of large goiter and liver function abnormalities.",
+     "sources": [
+      "C2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She consumes a number of dietary supplements.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Her ALT was three times the normal range.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Infectious, obstructive, and autoimmune causes were ruled out.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She was of normal body weight.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She increased her antioxidant and omega 3 intake.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Follow-up liver function tests were normal.",
+     "sources": [
+      "C14"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "Her abnormal liver function tests were due to excessive supplement use.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "We proposed re-introducing supplements one at a time.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She elected to stay off supplements.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She practiced mind-body techniques and exercise.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Counseling was offered for anxiety management.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "She added more supplements over time due to internet research.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "She varied supplement use and doses.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "She made dietary modifications.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 15,
+  "kept": 12,
+  "removed": 3,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.246,
+  "model": 14.12,
+  "check": 0.008,
+  "total": 14.37
+ }
+}

@@ -1,0 +1,109 @@
+[
+ {
+  "patient": "90928",
+  "question": "What did the Radiographic investigations show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Radiographic investigations were not included initially.",
+    "sources": [
+     "C4",
+     "C3"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "The initial work up did not include radiographic investigations.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "An open fracture of her left mandible was found.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C4",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.043,
+   "total": 3.56
+  }
+ },
+ {
+  "patient": "90928",
+  "question": "What did the examination by the ophthalmologist show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The ophthalmologist revealed no ocular injury.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C6",
+   "N4",
+   "C13"
+  ],
+  "seconds": {
+   "search": 0.051,
+   "total": 2.01
+  }
+ },
+ {
+  "patient": "90928",
+  "question": "Why was facial wounds cleaned with aqueous iodine solution given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Aqueous iodine solution was used to clean her facial wounds.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C5",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.046,
+   "total": 2.28
+  }
+ },
+ {
+  "patient": "90928",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N4",
+   "N1",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.036,
+   "total": 0.04
+  }
+ }
+]

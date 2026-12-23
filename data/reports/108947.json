@@ -1,0 +1,155 @@
+{
+ "patient": "108947",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient is a 40-year-old male with a road traffic accident.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He suffered a distal radius fracture of the left hand.",
+     "sources": [
+      "C1"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "He could move the fingers of the hand.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "There was no evidence of neurovascular deficit.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "His medical history is not significant for any illness.",
+     "sources": [
+      "C7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Crepitus was felt in the distal radius.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Movements around the wrist were painful and limited.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A comminuted fracture of the distal third radius was present.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The fracture had intra-articular extension.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The clinical diagnosis was a fracture of the lower end radius.",
+     "sources": [
+      "C8"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Open reduction and internal fixation was planned.",
+     "sources": [
+      "C9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The fixation used a 3.5 mm distal end radius locking plate.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The approach was volar FCR through a Henry’s approach.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The PL tendon was identified and protected.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Four months after, there was no pain or neurologic problems.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The FCR tendon was absent and identified as palmaris longus.",
+   "reason": "negation",
+   "explanation": "The record says the opposite, or does not rule this out.",
+   "section": "Examination and tests"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.167,
+  "model": 14.1,
+  "check": 0.013,
+  "total": 14.28
+ }
+}

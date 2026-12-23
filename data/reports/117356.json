@@ -1,0 +1,143 @@
+{
+ "patient": "117356",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient initially presented at age 5 with generalized convulsions, loss of consciousness, and left sided hemiplegia.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reported intermittent episodes of seizures.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient presented with complaints of intractable seizures.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A CT scan at initial presentation revealed a right posterior frontal hematoma.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Digital substraction angiography initially did not show an arteriovenous malformation.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "One year later, left sided limb power improved to Grade 3-4/5.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A MRI showed resolution of the hematoma and a gliotic cavity.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Subsequent MRI revealed abnormal vessels in the gliotic cavity.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has a history of a posterior frontal hematoma and subsequent arteriovenous malformation.",
+     "sources": [
+      "N1",
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The arteriovenous malformation was resected surgically.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Post-operative angiogram confirmed excision of the arteriovenous malformation.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was free from convulsions one year after surgery.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Hemiparesis persisted after the surgical intervention.",
+     "sources": [
+      "N8",
+      "N7"
+     ],
+     "corrected": true
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "Surgery was initially advised but declined by the patient’s parents.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 14,
+  "kept": 13,
+  "removed": 1,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.156,
+  "model": 12.82,
+  "check": 0.009,
+  "total": 12.99
+ }
+}

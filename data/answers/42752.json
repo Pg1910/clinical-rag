@@ -1,0 +1,115 @@
+[
+ {
+  "patient": "42752",
+  "question": "What condition did the Angiography point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Angiography demonstrated five branches leading from the sacral body, feeding the gluteal artery.",
+    "sources": [
+     "N9"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "Contrast injection confirmed the catheter to be situated in the right superior gluteal artery.",
+    "sources": [
+     "N8"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "Angiography demonstrated the origin of the endoleak being the right superior gluteal artery.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C12",
+   "N9",
+   "N8"
+  ],
+  "seconds": {
+   "search": 0.017,
+   "total": 4.08
+  }
+ },
+ {
+  "patient": "42752",
+  "question": "What did the ct angiogram show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The sac had expanded to a diameter of 6.4 cm.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A type II endoleak from collaterals originating in the left iliac system was thought to be the source of expansion.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C7",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.019,
+   "total": 3.03
+  }
+ },
+ {
+  "patient": "42752",
+  "question": "Why was direct puncture method given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The decision was made to treat the aneurysm via direct puncture method.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C10",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.032,
+   "total": 1.98
+  }
+ },
+ {
+  "patient": "42752",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.039,
+   "total": 0.04
+  }
+ }
+]

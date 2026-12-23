@@ -1,0 +1,116 @@
+[
+ {
+  "patient": "76225",
+  "question": "What did the Doppler US and angiographic examinations show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Doppler US showed a left CCA diameter of 4 mm.",
+    "sources": [
+     "N3",
+     "C7"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "Angiographic examinations showed the left ICA and its branches did not fill with contrast.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N3",
+   "C6"
+  ],
+  "seconds": {
+   "search": 0.019,
+   "total": 2.72
+  }
+ },
+ {
+  "patient": "76225",
+  "question": "What did the computed tomographic (ct) examination of the skull base show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The CT images showed a normally appearing right carotid canal but no clear image of the left one.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The previous angiographic images showed that the left ECA and its branches were well visible.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The left ICA and its branches did not show any filling with contrast.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "N6",
+   "C8"
+  ],
+  "seconds": {
+   "search": 0.032,
+   "total": 3.31
+  }
+ },
+ {
+  "patient": "76225",
+  "question": "When did the visual loss start?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The visual loss started one day ago.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C2",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.06
+  }
+ },
+ {
+  "patient": "76225",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.034,
+   "total": 0.03
+  }
+ }
+]

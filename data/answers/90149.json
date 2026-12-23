@@ -1,0 +1,108 @@
+[
+ {
+  "patient": "90149",
+  "question": "What did the Magnetic resonance imaging of the chest show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Magnetic resonance imaging of the chest showed a spherical tumour (28 × 27 × 20 mm) attached to the right atrium.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C7",
+   "N3"
+  ],
+  "seconds": {
+   "search": 58.506,
+   "total": 72.26
+  }
+ },
+ {
+  "patient": "90149",
+  "question": "What did the transthoracic echocardiography show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Transthoracic echocardiography excluded heart valve dysfunction.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "It confirmed the presence of a mass in the right atrium.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C9",
+   "C7"
+  ],
+  "seconds": {
+   "search": 0.018,
+   "total": 2.59
+  }
+ },
+ {
+  "patient": "90149",
+  "question": "Why was the lipoma excision performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The lipoma excision was carried out through incision of the right atrium.",
+    "sources": [
+     "C12"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The excision was performed at the base of the lipoma in the atrial wall.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C12",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.018,
+   "total": 3.12
+  }
+ },
+ {
+  "patient": "90149",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.013,
+   "total": 0.01
+  }
+ }
+]

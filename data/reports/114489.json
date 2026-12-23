@@ -1,0 +1,154 @@
+{
+ "patient": "114489",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with a vague headache since being tackled during exercise.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The headache worsened and was not relieved by medication.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced an episode of generalized partial seizure.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reported a headache aggravated several days later.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Initial brain CT revealed a small amount of subdural hematoma on the left.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Calcified nodules were noted at the left frontotemporal cortex.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The size of acute hematoma and cerebral edema increased on MRI.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A small enhancing mass was observed at the left cerebral convexity.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A 4 mm sized aneurysmal dilatation of the MCA was identified by MRA.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The initial diagnosis was a simple traumatic hemorrhage.",
+     "sources": [
+      "C4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "An MRI scan was performed after the seizure.",
+     "sources": [
+      "C6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A Magnetic resonance angiography (MRA) was performed.",
+     "sources": [
+      "C8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Emergency craniotomy was performed to eliminate the aneurysm.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient recovered without sequelae and was discharged.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The diagnosis evolved to include a subdural hematoma and cerebral edema.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Diagnosis"
+  },
+  {
+   "text": "Conservative management was initially employed.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 14,
+  "removed": 2,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.171,
+  "model": 13.09,
+  "check": 0.011,
+  "total": 13.27
+ }
+}

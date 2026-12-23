@@ -1,0 +1,141 @@
+{
+ "patient": "155425",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient experienced a loss of vision in the left eye after anesthesia wore off.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reported sudden dysarthria.",
+     "sources": [
+      "C5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s skin color changed to purple.",
+     "sources": [
+      "C5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The patient’s best corrected visual acuity was 1.0 in the right eye.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The left pupil was dilated and a relative afferent pupillary defect was present.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The left fundus showed a cherry red spot with retinal emboli.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Fluorescein angiography revealed prolonged choroidal filling in the left eye.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An ill-defined hyperintense lesion was seen at the left insular cortex on MRI.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient was diagnosed with ophthalmic artery obstruction.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was diagnosed with left middle cerebral artery infarction.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Ocular massage, intravenous mannitolization, and oxygen and carbon dioxide therapy were administered.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "At 2 months, the patient had no perception of light in the left eye.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The left fundus showed optic atrophy, retinal hemorrhages, and a fibrous change.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient reported decreased visual acuity in her left eye two hours before symptom onset.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  }
+ ],
+ "counts": {
+  "written": 14,
+  "kept": 13,
+  "removed": 1,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.225,
+  "model": 12.53,
+  "check": 0.015,
+  "total": 12.77
+ }
+}

@@ -1,0 +1,123 @@
+[
+ {
+  "patient": "72232",
+  "question": "What did the MRI show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The right knee MRI showed extensive marrow edema.",
+    "sources": [
+     "C14"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C14",
+   "C12"
+  ],
+  "seconds": {
+   "search": 9.67,
+   "total": 12.01
+  }
+ },
+ {
+  "patient": "72232",
+  "question": "What did the examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The examination showed severe tenderness over the medial side of the knee.",
+    "sources": [
+     "C5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "There was mild effusion and moderate limitation of range of motion.",
+    "sources": [
+     "C5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The MRI showed a moderate-sized focal area of marrow edema.",
+    "sources": [
+     "C6"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The MRI involved the medial femoral condyle.",
+    "sources": [
+     "C6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N13",
+   "N3",
+   "C12"
+  ],
+  "seconds": {
+   "search": 0.014,
+   "total": 4.42
+  }
+ },
+ {
+  "patient": "72232",
+  "question": "What dose of diclofenac sodium was given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "diclofenac sodium 50 mg twice daily.",
+    "sources": [
+     "C7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C7",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.018,
+   "total": 1.93
+  }
+ },
+ {
+  "patient": "72232",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient did not report any history of other joint involvement apart from knees.",
+    "sources": [
+     "N8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N8"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 2.0
+  }
+ }
+]

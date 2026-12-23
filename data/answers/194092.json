@@ -1,0 +1,108 @@
+[
+ {
+  "patient": "194092",
+  "question": "What condition did the Computed tomography scan of the abdomen and pelvis point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The imaging showed a right inguinal hernia with the appendix present.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N8",
+   "C3"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 2.02
+  }
+ },
+ {
+  "patient": "194092",
+  "question": "What did the physical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A 3 cm × 3 cm firm, nontender mass was palpable in the right groin just lateral to the pubic tubercle.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A classic oblique incision was made in the right groin using landmarks.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C3",
+   "N12",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 2.75
+  }
+ },
+ {
+  "patient": "194092",
+  "question": "Why was surgical intervention given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient elected to proceed with surgical intervention for hernia repair.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "An incidental appendectomy was performed due to dense adhesions.",
+    "sources": [
+     "N9"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "N11",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.6
+  }
+ },
+ {
+  "patient": "194092",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N4",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.032,
+   "total": 0.03
+  }
+ }
+]

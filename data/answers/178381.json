@@ -1,0 +1,108 @@
+[
+ {
+  "patient": "178381",
+  "question": "What did the cone-beam computed tomography (cbct) show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "CBCT showed a tunnel-like defect in the cortical bone of the right mandibular first molar vestibule.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The examination revealed lamellar appearance at the lower edge of the mandibular corpus.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "N4",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.03,
+   "total": 3.38
+  }
+ },
+ {
+  "patient": "178381",
+  "question": "Why was antibiotics given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient developed the swelling as a result of an infection three months previously.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient had been treated with antibiotics.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C3",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.03,
+   "total": 3.46
+  }
+ },
+ {
+  "patient": "178381",
+  "question": "Where was the swelling located?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The swelling was located in the right mandibular molar region.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C2",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 2.0
+  }
+ },
+ {
+  "patient": "178381",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.029,
+   "total": 2.01
+  }
+ }
+]

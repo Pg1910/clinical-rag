@@ -1,0 +1,122 @@
+[
+ {
+  "patient": "91779",
+  "question": "What did the Electrophysiological study show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The electrophysiological study was planned with a presumptive diagnosis of AVNRT.",
+    "sources": [
+     "C10"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The ablation was performed starting from the inferior lip of coronary sinus.",
+    "sources": [
+     "N10"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Intracardiac bipolar electrogram did not show any slow pathway potential.",
+    "sources": [
+     "N10"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Just at the upper limb of coronary sinus good junctional rhythm was noted.",
+    "sources": [
+     "N10"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C10",
+   "N10"
+  ],
+  "seconds": {
+   "search": 0.027,
+   "total": 4.85
+  }
+ },
+ {
+  "patient": "91779",
+  "question": "What did the electrocardiogram of tachycardia show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The electrocardiogram of tachycardia revealed similar morphology, with the heart rate of 210 beats/min.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C8",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.043,
+   "total": 2.55
+  }
+ },
+ {
+  "patient": "91779",
+  "question": "Why was intravenous adenosine and verapamil given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Intravenous adenosine and verapamil terminated the tachyardia.",
+    "sources": [
+     "C4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Intravenous adenosine terminated three episodes of tachycardia.",
+    "sources": [
+     "C16"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C4",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.049,
+   "total": 3.29
+  }
+ },
+ {
+  "patient": "91779",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.051,
+   "total": 0.05
+  }
+ }
+]

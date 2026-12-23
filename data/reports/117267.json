@@ -1,0 +1,151 @@
+{
+ "patient": "117267",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient is a 50-year-old woman with left breast cancer.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She has a history of subarachnoid hemorrhage.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She has a lumbar peritoneal shunt tube implanted for hydrocephalus.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Her breasts are large and drooping.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient desired DIEP flap reconstruction.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The shunt tube entered the abdominal cavity from the left rectus muscle.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Color Doppler ultrasound confirmed the perforator vessel on the day before surgery.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The skin of the spared breast experienced partial necrosis.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": []
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Immediate breast reconstruction with a DIEP flap was performed.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The shunt tube was withdrawn and reinserted during the flap elevation.",
+     "sources": [
+      "C7"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The perforator vessel was secured and dissected to the deep inferior epigastric vessels.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient had a smooth recovery with no complications.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "A preoperative CT scan showed the shunt tube piercing the lumbar vertebrae.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The flap was prepared on the right side to avoid the shunt tube.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The patient has left breast cancer, stage 1.",
+   "reason": "side",
+   "explanation": "The side of the body does not match the record.",
+   "section": "Diagnosis"
+  },
+  {
+   "text": "A follow-up appointment was scheduled in one week.",
+   "reason": "number",
+   "explanation": "A number in this statement is not in the record it cites.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 12,
+  "removed": 4,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.175,
+  "model": 13.64,
+  "check": 0.013,
+  "total": 13.83
+ }
+}

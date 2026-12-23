@@ -1,0 +1,155 @@
+{
+ "patient": "125659",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with a history of abducens nerve palsy in November 2001.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She reported severe headache seven months after endovascular trapping.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient complained of progressive dyspnea and occipital headache.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Neurologic examination showed a 6th cranial nerve palsy on the right.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Increased deep tendon reflexes were noted in the four extremities.",
+     "sources": [
+      "C6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "MR imaging revealed a giant aneurysm compressing the brain stem.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Cerebral angiography showed a fusiform giant aneurysm of the basilar trunk.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Part of the occluded right ICA was sectioned during surgery.",
+     "sources": [
+      "C15"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Follow-up angiography showed a patent bypass graft.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Coil embolization of the basilar trunk aneurysm was performed.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient had a giant fusiform aneurysm of the basilar trunk.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The bypass surgery involved sectioning of the occluded right ICA.",
+     "sources": [
+      "C15"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Follow-up angiography revealed a patent bypass graft.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Coil embolization of the basilar trunk aneurysm was performed.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Dyspnea, dysarthria, and quadriparesis developed six hours post-embolization.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "Heparinization and intubation were initiated after the neurological deterioration.",
+   "reason": "words",
+   "explanation": "The record does not say this in the passages it cites.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.176,
+  "model": 15.08,
+  "check": 0.014,
+  "total": 15.27
+ }
+}

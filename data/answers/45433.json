@@ -1,0 +1,83 @@
+[
+ {
+  "patient": "45433",
+  "question": "What dose of lamotrigine, sertaline, buspirone was given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Lamotrigine was 50mg twice a day.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Sertaline was 150 mg daily.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Buspirone was 5mg twice daily.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N5",
+   "C6"
+  ],
+  "seconds": {
+   "search": 0.029,
+   "total": 3.17
+  }
+ },
+ {
+  "patient": "45433",
+  "question": "What was the patient's condition at discharge?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "She was discharged home after a full recovery in 2 weeks.",
+    "sources": [
+     "N9"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C14",
+   "N6",
+   "C16"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 1.88
+  }
+ },
+ {
+  "patient": "45433",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N8",
+   "N1",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.028,
+   "total": 0.03
+  }
+ }
+]

@@ -1,0 +1,114 @@
+{
+ "patient": "146172",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient underwent a right total knee arthroplasty for osteoarthrosis.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced catheter breakage during removal.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "There was no neurological deficit at the time of admission.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "X-rays and a CT scan revealed a retained catheter fragment.",
+     "sources": [
+      "N2",
+      "N3"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The catheter was found coiled at the dura mater.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The catheter was confirmed between L2 and L3 spinous processes.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient had a retained epidural catheter fragment.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "A surgical removal of the retained catheter was performed.",
+     "sources": [
+      "C12"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A laminectomy was performed at L2-3.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The catheter was identified using an image intensifier.",
+     "sources": [
+      "C18"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 10,
+  "kept": 10,
+  "removed": 0,
+  "corrected": 3
+ },
+ "seconds": {
+  "search": 0.167,
+  "model": 10.22,
+  "check": 0.011,
+  "total": 10.4
+ }
+}

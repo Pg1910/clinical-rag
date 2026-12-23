@@ -1,0 +1,155 @@
+{
+ "patient": "73120",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with a slight periodontal bleeding of 5 days duration.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A spontaneous alveolar bleeding was observed in the fourth mandibular quadrant.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient denied cervicofacial trauma or coagulation system pathologies.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reported high mobility of the first and second molars.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s bleeding stopped after embolization.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "An orthopantomography revealed a dubious periapical image.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A CT scan showed a large intraosseous arteriovenous malformation.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The malformation extended from the right mandibular body to the pterygoid region.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Selective arteriography and MRI were performed to assess the lesion.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient had an intraosseous arteriovenous malformation.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Embolization of the drainage vein and arterial vessels was performed.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient received general anesthesia and femoral approach.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was intubated and sedated for 24 hours.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Bleeding stopped after the embolization procedure.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A control arteriography showed a significant reduction of the lesion.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The main drainage vein was identified via radiological tests.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.171,
+  "model": 13.11,
+  "check": 0.01,
+  "total": 13.29
+ }
+}

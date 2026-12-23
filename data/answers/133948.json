@@ -1,0 +1,108 @@
+[
+ {
+  "patient": "133948",
+  "question": "What did the Magnetic resonance imaging (MRI) scan show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The magnetic resonance imaging (MRI) scan showed an increased amount of joint fluid and bone marrow edema in the left hip.",
+    "sources": [
+     "C6"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The MRI scan also detected femoral head necrosis on the contralateral side.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N5",
+   "C6"
+  ],
+  "seconds": {
+   "search": 0.017,
+   "total": 2.98
+  }
+ },
+ {
+  "patient": "133948",
+  "question": "What did the anteroposterior view of the left hip show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "An anteroposterior view of the left hip revealed sclerosis and collapse of the femoral head and dysplasia of the hip.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C6",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 2.18
+  }
+ },
+ {
+  "patient": "133948",
+  "question": "What was the outcome of the total hip arthroplasty (tha)?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A second THA was performed one year after the first THA of the left hip.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient was discharged in good condition after the surgery without specific complications.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C11",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.86
+  }
+ },
+ {
+  "patient": "133948",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.029,
+   "total": 0.03
+  }
+ }
+]

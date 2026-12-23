@@ -1,0 +1,155 @@
+{
+ "patient": "149866",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with inability to walk on both lower limbs for the last 3 months.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient initially walked with a limp and swayed while walking.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced sudden onset pain in her right groin while walking.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was unable to bear weight on her right lower limb.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced similar pain in her left groin and was unable to bear weight on either lower limb.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Clinical findings were consistent with coxa vara deformity of bilateral hips.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "There was a possibility of bilateral non-union of pathological fracture of femur neck.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Imaging revealed polyostotic fibrous dysplasia with bilateral Shepherd’s crook deformity.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The imaging showed evidence of fibrous dysplastic lesions in the shaft of the left tibia.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Magnetic resonance scanning showed fibrous dysplasia of the proximal femur shaft and a sub-capital fracture of the femur neck.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has polyostotic fibrous dysplasia with bilateral Shepherd’s crook deformity and non-union of pathological fracture of the neck femur.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Correction of the deformity was planned to realign the head, neck, and shaft.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Oblique osteotomy was performed from distal to the greater trochanter up to the neck level.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A 135° Dynamic Richard’s screw was used with a long side plate.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Post-operatively, a neck shaft angle of 135° was achieved on the right side and 133° on the left.",
+     "sources": [
+      "N12"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "A tension band wire was applied to hold the greater trochanter aligned.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.178,
+  "model": 15.32,
+  "check": 0.011,
+  "total": 15.51
+ }
+}

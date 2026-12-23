@@ -1,0 +1,101 @@
+[
+ {
+  "patient": "122288",
+  "question": "What did the Cerebral angiogram show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A cerebral angiogram demonstrated a dominant right vertebral artery.",
+    "sources": [
+     "C15"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The angiogram also showed left vertebral atresia.",
+    "sources": [
+     "C15"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "C14",
+   "C15"
+  ],
+  "seconds": {
+   "search": 0.075,
+   "total": 3.22
+  }
+ },
+ {
+  "patient": "122288",
+  "question": "What did the computed tomography (ct) scan show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The CT scan revealed direct cannulation of the aortic knob with the sheath.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C5",
+   "C6"
+  ],
+  "seconds": {
+   "search": 0.031,
+   "total": 2.22
+  }
+ },
+ {
+  "patient": "122288",
+  "question": "Why was stent graft placement given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "We elected to proceed with stent graft placement to manage this injury.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "N8",
+   "C13"
+  ],
+  "seconds": {
+   "search": 0.023,
+   "total": 2.03
+  }
+ },
+ {
+  "patient": "122288",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N3",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.034,
+   "total": 0.03
+  }
+ }
+]

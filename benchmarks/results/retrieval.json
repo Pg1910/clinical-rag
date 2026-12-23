@@ -1,0 +1,139 @@
+{
+ "questions": 593,
+ "patients": 52,
+ "tuning_questions": 289,
+ "passages": 2316,
+ "k": 5,
+ "embedding_model": "BAAI/bge-small-en-v1.5",
+ "settings": {
+  "offset": 10,
+  "meaning": 0.6,
+  "note": 0.2
+ },
+ "methods": {
+  "first_version": {
+   "hit": {
+    "mean": 0.6965,
+    "low": 0.6541,
+    "high": 0.7365
+   },
+   "recall": {
+    "mean": 0.5255,
+    "low": 0.4891,
+    "high": 0.5641
+   },
+   "mrr": {
+    "mean": 0.5865,
+    "low": 0.5426,
+    "high": 0.6303
+   },
+   "ndcg": {
+    "mean": 0.5049,
+    "low": 0.4696,
+    "high": 0.5419
+   },
+   "nothing_found": 0.1433
+  },
+  "words": {
+   "hit": {
+    "mean": 0.8668,
+    "low": 0.827,
+    "high": 0.902
+   },
+   "recall": {
+    "mean": 0.6916,
+    "low": 0.6571,
+    "high": 0.7242
+   },
+   "mrr": {
+    "mean": 0.675,
+    "low": 0.6384,
+    "high": 0.7142
+   },
+   "ndcg": {
+    "mean": 0.6647,
+    "low": 0.6368,
+    "high": 0.6922
+   }
+  },
+  "meaning": {
+   "hit": {
+    "mean": 0.8246,
+    "low": 0.7945,
+    "high": 0.8541
+   },
+   "recall": {
+    "mean": 0.6278,
+    "low": 0.596,
+    "high": 0.6602
+   },
+   "mrr": {
+    "mean": 0.6562,
+    "low": 0.6171,
+    "high": 0.692
+   },
+   "ndcg": {
+    "mean": 0.6272,
+    "low": 0.5992,
+    "high": 0.6553
+   }
+  },
+  "combined": {
+   "hit": {
+    "mean": 0.9005,
+    "low": 0.8702,
+    "high": 0.9266
+   },
+   "recall": {
+    "mean": 0.7135,
+    "low": 0.6802,
+    "high": 0.7455
+   },
+   "mrr": {
+    "mean": 0.7377,
+    "low": 0.7048,
+    "high": 0.7709
+   },
+   "ndcg": {
+    "mean": 0.6998,
+    "low": 0.6731,
+    "high": 0.7248
+   }
+  }
+ },
+ "by_kind": {
+  "Examination": {
+   "hit": 0.9697,
+   "questions": 99
+  },
+  "History": {
+   "hit": 0.9677,
+   "questions": 31
+  },
+  "Reason for visit": {
+   "hit": 0.96,
+   "questions": 50
+  },
+  "Tests": {
+   "hit": 0.947,
+   "questions": 132
+  },
+  "Symptoms": {
+   "hit": 0.9101,
+   "questions": 89
+  },
+  "Treatment": {
+   "hit": 0.9067,
+   "questions": 75
+  },
+  "Surgery": {
+   "hit": 0.7889,
+   "questions": 90
+  },
+  "Follow-up": {
+   "hit": 0.5556,
+   "questions": 27
+  }
+ },
+ "ms_per_search": 17.7
+}

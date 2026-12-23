@@ -1,0 +1,155 @@
+{
+ "patient": "152076",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 60-year-old male patient presented with a hole in his upper jaw for 2 years.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He has been wearing a suction cup denture entire day and night.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reported escaping water through his nose.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "His medical history is uneventful.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A perforation in the palate measuring 2.5 cm × 2 cm was found.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The palate showed loss of bone from the mid-palate region.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "Local anesthesia with adrenaline was injected around the lesion.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The fistula margins were excised to remove the epithelial lining.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A partial thickness palatal flap was raised and rotated laterally.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has a palatal fistula.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The patient has a loss of bone from the mid palate.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The patient was advised to discontinue the denture.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A palatal rotational flap surgery was planned.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "General anesthesia was induced by nasotracheal intubation.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The palate was covered with a Beta dine dressing.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "3–0 black silk sutures were used to secure the flap.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 16,
+  "kept": 16,
+  "removed": 0,
+  "corrected": 4
+ },
+ "seconds": {
+  "search": 0.193,
+  "model": 14.77,
+  "check": 0.012,
+  "total": 14.97
+ }
+}

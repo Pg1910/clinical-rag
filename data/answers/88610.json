@@ -1,0 +1,106 @@
+[
+ {
+  "patient": "88610",
+  "question": "What did the x-ray show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "X rays showed no fractures.",
+    "sources": [
+     "C4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C4",
+   "N4",
+   "N9"
+  ],
+  "seconds": {
+   "search": 0.018,
+   "total": 1.78
+  }
+ },
+ {
+  "patient": "88610",
+  "question": "Where was the pain located?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N6",
+   "C5",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.018,
+   "total": 0.02
+  }
+ },
+ {
+  "patient": "88610",
+  "question": "What is the patient's past medical history?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The participant had no leg or spine injuries at the time of the study.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Five months after the study, she suffered an inversion right ankle sprain.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The participant was running with pain at 60% of her optimum.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [
+   {
+    "text": "X rays revealed no fractures following the ankle sprain.",
+    "reason": "negation",
+    "explanation": "The record says the opposite, or does not rule this out."
+   }
+  ],
+  "closest": [
+   "N1",
+   "N5",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 4.45
+  }
+ },
+ {
+  "patient": "88610",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 0.02
+  }
+ }
+]

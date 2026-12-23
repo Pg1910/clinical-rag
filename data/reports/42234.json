@@ -1,0 +1,162 @@
+{
+ "patient": "42234",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient initially felt sudden abdominal pain.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A 5 cm diameter cystic tumor was found in the pancreatic tail.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Fluid collection was present around the tumor.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "There was no history of blunt abdominal trauma.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "She had no abdominal symptoms at three months.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "CT revealed a 5 cm diameter cystic tumor in the pancreatic tail.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Fluid collection was observed around the tumor.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The tumor was diagnosed as a SPT of the pancreas.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The tumor was 4 cm in diameter at the time of the CT.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The tumor was distant from the main pancreatic duct.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient had a spontaneous pancreatic tumor (SPT).",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The tumor was diagnosed as a SPT of the pancreas.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Laparoscopic enucleation of the tumor was proposed.",
+     "sources": [
+      "C10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Laparoscopic enucleation was performed with five trocars.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The operation duration was 126 minutes.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A pancreatic fistula of grade A was present.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was discharged on postoperative day 7.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 17,
+  "kept": 17,
+  "removed": 0,
+  "corrected": 2
+ },
+ "seconds": {
+  "search": 0.158,
+  "model": 13.7,
+  "check": 0.012,
+  "total": 13.87
+ }
+}

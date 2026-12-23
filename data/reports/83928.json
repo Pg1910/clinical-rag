@@ -1,0 +1,161 @@
+{
+ "patient": "83928",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with increased shortness of breath and dyspnea on exertion.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient has a history of coronary artery disease.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He experienced atrial fibrillation with a rapid ventricular rate.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "His left ventricle ejection fraction was 20%.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The heart rate was 140 during the emergency department visit.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A diltiazem infusion was initiated.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The echocardiogram showed progressive worsening of ischemic cardiomyopathy.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has ischemic cardiomyopathy.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He has ischemic colitis.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Inotropic support was started.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An intra-aortic balloon pump (IABP) was placed.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Proton pump inhibitor infusion was initiated.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An esophagogastroduodenoscopy was performed.",
+     "sources": [
+      "N4",
+      "N5"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The IABP was repositioned.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "He reported orthopnea.",
+   "reason": "words",
+   "explanation": "The record does not say this in the passages it cites.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "The patient’s hemoglobin decreased from 10.1 to 7.7.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "The ejection fraction decreased to 18%.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 14,
+  "removed": 3,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.158,
+  "model": 14.5,
+  "check": 0.009,
+  "total": 14.67
+ }
+}

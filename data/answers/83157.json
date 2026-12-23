@@ -1,0 +1,101 @@
+[
+ {
+  "patient": "83157",
+  "question": "What condition did the Digital subtraction angiography (DSA) point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A DSA disclosed a giant partially thrombosed aneurysm of the ICA on the right side.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N8",
+   "C5"
+  ],
+  "seconds": {
+   "search": 0.032,
+   "total": 2.09
+  }
+ },
+ {
+  "patient": "83157",
+  "question": "What did the ophthalmologic examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The ophthalmologic examination showed a bilateral constriction of the visual field.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The ophthalmologic examination showed a slight reduction in the visual acuity on the right side.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C3",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.032,
+   "total": 2.76
+  }
+ },
+ {
+  "patient": "83157",
+  "question": "What dose of double antiplatelet medication was given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient was discharged home with 75 mg of clopidogrel and 100 mg of aspirin per day.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C11",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.03,
+   "total": 2.35
+  }
+ },
+ {
+  "patient": "83157",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.032,
+   "total": 0.03
+  }
+ }
+]

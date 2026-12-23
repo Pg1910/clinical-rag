@@ -1,0 +1,115 @@
+[
+ {
+  "patient": "3058",
+  "question": "What condition did the Computed tomographic (CT) scan point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The CT scan revealed a lytic lesion of the fifth lumbar vertebral bone.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The CT scan revealed a small nodule in the lower lobe of the right lung.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C6",
+   "C7"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 2.69
+  }
+ },
+ {
+  "patient": "3058",
+  "question": "What did the laboratory studies show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The results of laboratory studies were either within normal limits or negative.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A CT scan revealed a lytic lesion of the fifth lumbar vertebral bone.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A small nodule (1.2 cm in diameter) was found in the lower lobe of the right lung.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C5",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 3.79
+  }
+ },
+ {
+  "patient": "3058",
+  "question": "What was the patient's condition at discharge?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient was placed under close observation with suspicion of multiple metastases.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N4",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 2.18
+  }
+ },
+ {
+  "patient": "3058",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 2.49
+  }
+ }
+]

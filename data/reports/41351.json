@@ -1,0 +1,155 @@
+{
+ "patient": "41351",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "He has a past medical history of mild dilated cardiomyopathy.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He has ventricular tachycardia.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He requires biventricular endocardial pacing for cardiac resynchronization therapy.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He has previous percutaneous endocardial pacing system implantations via the right and left subclavian veins.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The pacing leads and box were removed.",
+     "sources": [
+      "C4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Antibiotics were used to treat the infection.",
+     "sources": [
+      "C4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A lower half limited median sternotomy was performed.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A second limited transverse sternotomy was performed.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The pericardium was opened in the midline.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient requires surgical implantation of a new epicardial pacing system.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "A new epicardial pacing system was surgically implanted.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The right atrial leads were sutured to the right atrial appendage.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The right ventricular bipolar leads were sutured to the right ventricle.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Access to the left ventricle was achieved with an epicardial tissue stabilizing system.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The defibrillating patch was tested with a threshold of < 10 Jules.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": true
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient presented with Staphylococcus aureus infection of his endocardial pacing system.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.238,
+  "model": 13.87,
+  "check": 0.009,
+  "total": 14.12
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "patient": "149815",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with pain in his hip.",
+     "sources": [
+      "C3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The initial X-ray showed a femoral neck fracture.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He also had macroscopic and laboratory confirmed hematuria.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A CT scan was not available initially.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A Foley catheter was introduced.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The femoral head was found in the pelvis.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A 50 mm Austin Moore prosthesis was implanted.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient had an anterior dislocation of the femoral head.",
+     "sources": [
+      "C5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Surgery was performed with anterior capsulotomy.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Gentamicin was used to debride the hip.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A total cemented Muller prosthesis was implanted.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "He reported bleeding.",
+   "reason": "words",
+   "explanation": "The record does not say this in the passages it cites.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "Antibiotics were administered.",
+   "reason": "words",
+   "explanation": "The record does not say this in the passages it cites.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The femoral head was extracted via abdominal approach.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  },
+  {
+   "text": "A Girdlestone hip was fitted for 5 months.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 15,
+  "kept": 11,
+  "removed": 4,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.172,
+  "model": 11.84,
+  "check": 0.008,
+  "total": 12.02
+ }
+}

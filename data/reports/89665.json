@@ -1,0 +1,141 @@
+{
+ "patient": "89665",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with acute lower back pain commencing during coitus, radiating down the right leg.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reported claudication-type pain in his right leg after approximately 100 metres.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient has a history of marked hypertension and hyperlipidaemia.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The initial MRI scan showed no evidence of spinal cord pathology.",
+     "sources": [
+      "C4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The right leg pulses were absent on examination.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The right arm blood pressure was 130/70 mmHg, while the left arm was 160/80 mmHg.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An urgent abdominal ultrasound demonstrated dissection of the intra-abdominal aorta.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A CT scan confirmed a Type A aortic dissection extending to the bifurcation.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has a Type A aortic dissection.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The patient was referred for an urgent neurosurgical opinion initially.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was then referred for an urgent vascular surgical opinion.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was admitted to the hospital for further treatment.",
+     "sources": [
+      "C14"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A transthoracic echocardiogram confirmed turbulent flow in the ascending aorta.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient made an uneventful recovery in the intensive care unit.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 14,
+  "kept": 14,
+  "removed": 0,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.259,
+  "model": 14.73,
+  "check": 0.01,
+  "total": 15.0
+ }
+}

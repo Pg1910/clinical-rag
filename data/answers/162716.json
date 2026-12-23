@@ -1,0 +1,108 @@
+[
+ {
+  "patient": "162716",
+  "question": "What did the assessment of left neck vessels show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The left neck vessels were found to be good.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N5",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.024,
+   "total": 1.96
+  }
+ },
+ {
+  "patient": "162716",
+  "question": "Why was application of warm saline, xylocaine solution, and papaverine given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Warm saline was applied.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Xylocaine solution was applied.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Papaverine was applied later.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C6",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 2.84
+  }
+ },
+ {
+  "patient": "162716",
+  "question": "What was the outcome of the composite resection and reconstruction with fibula free flap?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A fibula free flap was used for reconstruction.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 2.59
+  }
+ },
+ {
+  "patient": "162716",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 0.03
+  }
+ }
+]

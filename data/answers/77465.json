@@ -1,0 +1,113 @@
+[
+ {
+  "patient": "77465",
+  "question": "What condition did the Biopsy of the tumor and lesions of the right lung point to?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [
+   {
+    "text": "The biopsy of the tumor and lesions of the right lung pointed to sclerosing xanthofibroma.",
+    "reason": "name",
+    "explanation": "This names something that is nowhere in the patient's record."
+   }
+  ],
+  "closest": [
+   "N6",
+   "N7",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.028,
+   "total": 2.3
+  }
+ },
+ {
+  "patient": "77465",
+  "question": "What did the x-ray show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The X-ray showed a shadow in the lower part of the right hemithorax.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The CT-scan revealed a tumor of 8 × 4 cm with heterogeneous density.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The CT-scan showed micronodular infiltrations up to 5 mm.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A nodule with a diameter almost 1 cm was seen in the right lung.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C6",
+   "N11"
+  ],
+  "seconds": {
+   "search": 0.031,
+   "total": 4.62
+  }
+ },
+ {
+  "patient": "77465",
+  "question": "Why was the oncologic resection of the tumor of the thoracic wall performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "An oncologic resection of the tumor of the thoracic wall was considered realistic.",
+    "sources": [
+     "C13"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C13",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.023,
+   "total": 2.56
+  }
+ },
+ {
+  "patient": "77465",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 0.02
+  }
+ }
+]

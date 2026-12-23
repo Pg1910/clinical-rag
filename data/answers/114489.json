@@ -1,0 +1,108 @@
+[
+ {
+  "patient": "114489",
+  "question": "What did the magnetic resonance angiography (mra) show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Magnetic resonance angiography (MRA) revealed a 4 mm sized aneurysmal dilatation of the cortical branch of the MCA, which supplies the superior temporal region.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The MRA test showed a 4 mm sized aneurysmal dilatation of the cortical branch of the MCA, which supplies the superior temporal region.",
+    "sources": [
+     "C9"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C8",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 3.58
+  }
+ },
+ {
+  "patient": "114489",
+  "question": "What was the outcome of the emergency craniotomy?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "An emergency craniotomy was performed to eliminate the aneurysm.",
+    "sources": [
+     "C10"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The subdural hematoma was removed by repeated gentle irrigation and suction.",
+    "sources": [
+     "C11"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C10",
+   "N4",
+   "C11"
+  ],
+  "seconds": {
+   "search": 0.069,
+   "total": 2.9
+  }
+ },
+ {
+  "patient": "114489",
+  "question": "What was the patient's condition at discharge?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient recovered without sequelae and was discharged after a short while.",
+    "sources": [
+     "N8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N8",
+   "C18",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 2.0
+  }
+ },
+ {
+  "patient": "114489",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N3",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.017,
+   "total": 0.02
+  }
+ }
+]

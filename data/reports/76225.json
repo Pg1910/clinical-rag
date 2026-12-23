@@ -1,0 +1,125 @@
+{
+ "patient": "76225",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with a half-hour-long visual loss in her left eye one day prior.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She had a prior diagnosis of a left ICA occlusion from another medical center.",
+     "sources": [
+      "C3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The ECA and its branches were present on the left side.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The ICA showed no Doppler signal and gray-scale findings.",
+     "sources": [
+      "C7"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "A CT examination of the skull base revealed a normally appearing right carotid canal.",
+     "sources": [
+      "C8"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The previous angiographic images showed the left ECA filling with contrast.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has ICA agenesis.",
+     "sources": [
+      "C9"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Regular check-ups are required.",
+     "sources": [
+      "C10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A healthy lifestyle should be followed.",
+     "sources": [
+      "C10"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient sought an extracranial carotid Doppler US examination.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "The right CCA diameter was 8 mm, while the left CCA was 4 mm.",
+   "reason": "side",
+   "explanation": "The side of the body does not match the record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The patient should seek further evaluation if symptoms occur.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 12,
+  "kept": 9,
+  "removed": 3,
+  "corrected": 2
+ },
+ "seconds": {
+  "search": 0.171,
+  "model": 10.91,
+  "check": 0.02,
+  "total": 11.1
+ }
+}

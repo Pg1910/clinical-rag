@@ -1,0 +1,154 @@
+{
+ "patient": "177225",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "Her mother has end-stage breast cancer.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was the main caregiver for her mother.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient focused on dishwashing.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was diagnosed with ASD in adulthood.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Home care staff occasionally worried about the mother’s care.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The daughter was not present during home care visits.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The mother’s condition worsened temporarily after five months.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient did not understand her mother’s discomfort.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s inappropriate behavior decreased after intervention.",
+     "sources": [
+      "N16"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": []
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The doctor suggested the patient share her mother’s condition.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The doctor planned to inform the family about the diagnosis.",
+     "sources": [
+      "C10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The doctor planned to discuss support needs with the patient.",
+     "sources": [
+      "C9",
+      "N9"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The doctor planned to follow up on the patient’s care.",
+     "sources": [
+      "C10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The doctor asked the patient to listen to how her father would react.",
+     "sources": [
+      "N16"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient is a 37-year-old woman with ASD living with her parents in Japan.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "The patient has a diagnosis of Autism Spectrum Disorder.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Diagnosis"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 14,
+  "removed": 2,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.451,
+  "model": 13.72,
+  "check": 0.016,
+  "total": 14.19
+ }
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "patient": "155216",
+  "question": "How did the patient respond to olanzapine tablets?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "She had been taking olanzapine tablets in 2.5–10 mg doses per day at different times.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "She had been taking olanzapine for your mental illness for seven years.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "N4",
+   "N12"
+  ],
+  "seconds": {
+   "search": 0.02,
+   "total": 2.83
+  }
+ },
+ {
+  "patient": "155216",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [
+   {
+    "text": "She was not prescribed any other psychotropic medication besides trihexyphenidyl.",
+    "reason": "name",
+    "explanation": "This names something that is nowhere in the patient's record."
+   }
+  ],
+  "closest": [
+   "N4",
+   "N23",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 1.99
+  }
+ }
+]

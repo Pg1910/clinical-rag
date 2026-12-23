@@ -1,0 +1,108 @@
+[
+ {
+  "patient": "136355",
+  "question": "Why was ventral hernia repair given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient had a Type 2 abdominal wall defect.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Five years later, the patient underwent an open mesh repair.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N2",
+   "C5"
+  ],
+  "seconds": {
+   "search": 0.032,
+   "total": 2.56
+  }
+ },
+ {
+  "patient": "136355",
+  "question": "Why was the skin grafting performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The skin over the hernia was grafted due to second-degree deep dermal burns.",
+    "sources": [
+     "C4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A fascia lata graft was harvested from the left thigh and sutured.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "N3",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.031,
+   "total": 2.95
+  }
+ },
+ {
+  "patient": "136355",
+  "question": "What was the patient's condition at discharge?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient had a Type 2 abdominal wall defect at discharge.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "C4"
+  ],
+  "seconds": {
+   "search": 0.059,
+   "total": 2.56
+  }
+ },
+ {
+  "patient": "136355",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.109,
+   "total": 0.11
+  }
+ }
+]

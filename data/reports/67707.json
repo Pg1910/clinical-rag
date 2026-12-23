@@ -1,0 +1,155 @@
+{
+ "patient": "67707",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 26 year old male presented with increasing right knee pain and functional debility.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient has a history of osteochondritis dissecans.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He had multiple past surgical interventions.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient noted an initial diagnosis of OCD at age 13.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He was unable to perform any activities that involve prolonged weight bearing.",
+     "sources": [
+      "C8"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A moderate right knee effusion was present.",
+     "sources": [
+      "N14"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient had full range of motion and the knee was stable.",
+     "sources": [
+      "N14"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "X-Ray confirmed early degenerative change with intercondylar notch osteophytes.",
+     "sources": [
+      "N15"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "There was noted concavity to the lateral aspect of the medial femoral condyle.",
+     "sources": [
+      "N15"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "MRI showed marked abnormality over the weight bearing portion of the medial femoral condyle measuring 2.3 cm × 1.5 cm.",
+     "sources": [
+      "N16"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient’s knee pain and debility are related to his history of osteochondritis dissecans and previous surgical interventions.",
+     "sources": [
+      "C11"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Physical therapy was recommended to reduce pain and improve mobility.",
+     "sources": [
+      "C12"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Pain medication and a knee brace were considered.",
+     "sources": [
+      "C12"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient received a total of 118 million MSCs.",
+     "sources": [
+      "N35"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A second injection of 50 million MSCs was given at 6 months.",
+     "sources": [
+      "N35"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "KOOS scores consistently improved across the follow-up period.",
+     "sources": [
+      "N54"
+     ],
+     "corrected": true
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 16,
+  "kept": 16,
+  "removed": 0,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.275,
+  "model": 15.37,
+  "check": 0.04,
+  "total": 15.68
+ }
+}

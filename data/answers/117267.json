@@ -1,0 +1,94 @@
+[
+ {
+  "patient": "117267",
+  "question": "What did the Color Doppler ultrasound show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Color Doppler ultrasound confirmed the perforator vessel on the day before surgery.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C10",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.027,
+   "total": 2.62
+  }
+ },
+ {
+  "patient": "117267",
+  "question": "What did the preoperative computed tomography scan show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A preoperative computed tomography scan showed the shunt tube pierced the intervertebral lumbar.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C5",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.48
+  }
+ },
+ {
+  "patient": "117267",
+  "question": "Why was diep flap reconstruction given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient consented to DIEP flap reconstruction.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "N6",
+   "C8"
+  ],
+  "seconds": {
+   "search": 0.02,
+   "total": 2.68
+  }
+ },
+ {
+  "patient": "117267",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.023,
+   "total": 0.02
+  }
+ }
+]

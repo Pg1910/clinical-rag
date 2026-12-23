@@ -1,0 +1,162 @@
+{
+ "patient": "64941",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with substernal chest pain, dizziness, and shortness of breath, occurring weekly.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He reported increasing chest pain radiating to the left shoulder over the past week.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s past medical history includes coronary artery disease, bypass graft in 2009, and stenting in 2008.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He also has hypercholesterolemia and hypothyroidism.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient denied nausea, vomiting, sweating, or loss of consciousness.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A cardiac catheterization revealed a 65% ejection fraction.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The previous grafts and stent were patent.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "His vital signs were within normal limits.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A CT scan with no contrast showed no intracranial abnormality.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient presented with an acute ischemic stroke.",
+     "sources": [
+      "N8",
+      "N2"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "tPA was administered as the patient was within the window period.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The repeat aPTT was reported in the normal range.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "An MRI showed acute ischemic changes in the right parietal lobe.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was discharged home on aspirin and a statin.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "His NIH stroke scale improved to 1 at discharge.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The NIH stroke scale was 9 upon arrival.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The patient’s symptoms suggest a stroke.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Diagnosis"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 15,
+  "removed": 2,
+  "corrected": 4
+ },
+ "seconds": {
+  "search": 0.391,
+  "model": 15.99,
+  "check": 0.022,
+  "total": 16.4
+ }
+}

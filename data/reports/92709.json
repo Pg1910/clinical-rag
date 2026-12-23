@@ -1,0 +1,156 @@
+{
+ "patient": "92709",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 38 year old Vietnamese man presented with a 10 month history of epigastric pain.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He experienced fatigue during this time.",
+     "sources": [
+      "N1",
+      "C2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reported a weight loss of 10 kg.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He had recent onset jaundice.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A tender mass was found in the right upper quadrant.",
+     "sources": [
+      "C3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A CT scan revealed a 7 × 5 cm mass adjacent to the duodenum.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The mass contained fluid and air and abutted the hepatic flexure.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Intravenous antibiotics were administered.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A colonoscopy revealed a lesion in the transverse colon.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Histology showed a mucinous adenocarcinoma.",
+     "sources": [
+      "C6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient was diagnosed with a mucinous adenocarcinoma.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "A laparotomy was performed to remove the tumour.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The colonic tumour invaded the gallbladder and duodenum.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A right hemicolectomy and ileotransverse anastamosis were performed.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The duodenal wall came away during the procedure.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A retrograde cholecystectomy was carried out.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 16,
+  "kept": 16,
+  "removed": 0,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.159,
+  "model": 15.5,
+  "check": 0.006,
+  "total": 15.67
+ }
+}

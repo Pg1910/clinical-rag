@@ -1,0 +1,163 @@
+{
+ "patient": "171894",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented to the orthopedics department eight years after a total left hip arthroplasty due to severe osteoarthritis pain.",
+     "sources": [
+      "N1",
+      "N2"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The patient experienced progressive pain in the affected hip, particularly when walking.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reported difficulties in deambulation due to the hip pain.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced early symptoms of infection three weeks after the revision surgery.",
+     "sources": [
+      "C6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The symptoms included high fever, suppuration, no wound healing, and laboratory abnormalities.",
+     "sources": [
+      "C7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "An X-ray examination revealed extensive femoral bone loss with displacement of the femoral component.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An MRI showed a femoral pseudo-tumor (bone proliferation).",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A revision total hip arthroplasty was performed with a reconstruction ring and cemented dual mobility cups.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Three weeks after the revision surgery, the patient developed symptoms of infection.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The initial attempt at conservative management was unsuccessful.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has a wound dehiscence with hardware exposure on her left knee.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "A latissimus dorsi musculocutaneous flap was transferred to the lateral knee defect.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The thoracodorsal artery and vein were anastomosed end to end.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The flap was properly inset to avoid dead spaces.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The donor site was closed primarily.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The patient was enrolled in an outpatient rehabilitation program.",
+     "sources": [
+      "N14"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient has a lateral knee defect requiring surgical intervention.",
+   "reason": "words",
+   "explanation": "The record does not say this in the passages it cites.",
+   "section": "Diagnosis"
+  }
+ ],
+ "counts": {
+  "written": 17,
+  "kept": 16,
+  "removed": 1,
+  "corrected": 3
+ },
+ "seconds": {
+  "search": 0.28,
+  "model": 15.24,
+  "check": 0.026,
+  "total": 15.55
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "rows": [
+  {
+   "name": "A wrong number, dose or date",
+   "removed": 0.918,
+   "tested": 61
+  },
+  {
+   "name": "Left and right swapped",
+   "removed": 0.6739,
+   "tested": 92
+  },
+  {
+   "name": "Upper and lower, or another pair, swapped",
+   "removed": 0.717,
+   "tested": 53
+  },
+  {
+   "name": "Yes turned into no, or no into yes",
+   "removed": 0.9109,
+   "tested": 202
+  },
+  {
+   "name": "A drug or finding the patient never had",
+   "removed": 0.947,
+   "tested": 132
+  },
+  {
+   "name": "A statement about another patient",
+   "removed": 0.9939,
+   "tested": 330
+  },
+  {
+   "name": "No mistake: true statement removed by error",
+   "removed": 0.1067,
+   "tested": 375,
+   "correct": true
+  }
+ ]
+}

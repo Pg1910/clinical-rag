@@ -1,0 +1,122 @@
+[
+ {
+  "patient": "125729",
+  "question": "What did the Conventional radiography show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Conventional radiography of the left leg showed mottled calcifications within the muscles.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "It did not reveal erosions of tibia or fibula.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "N6",
+   "C14"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.55
+  }
+ },
+ {
+  "patient": "125729",
+  "question": "What did the physical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Muscle strength of both lower extremities was normal.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Sensation in both lower extremities was intact.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The straight leg raising test was normal.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Conventional radiography showed mottled calcifications in the left calf.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C14",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.023,
+   "total": 3.97
+  }
+ },
+ {
+  "patient": "125729",
+  "question": "Why was alternative treatments given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Alternative treatments including acupuncture and Korean herbal medications had been tried many times without much success.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N2",
+   "C7"
+  ],
+  "seconds": {
+   "search": 0.027,
+   "total": 2.14
+  }
+ },
+ {
+  "patient": "125729",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.023,
+   "total": 0.02
+  }
+ }
+]

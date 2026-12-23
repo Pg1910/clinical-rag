@@ -1,0 +1,122 @@
+[
+ {
+  "patient": "155425",
+  "question": "What condition did the Fluorescein angiography point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Fluorescein angiography showed markedly prolonged choroidal filling around the optic disc.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A delay in retinal arterial filling was also observed in the left eye.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C9",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.018,
+   "total": 2.84
+  }
+ },
+ {
+  "patient": "155425",
+  "question": "What did the fundus examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The right fundus appeared normal.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The left fundus showed a cherry red spot.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Visible emboli were in several retinal arteries.",
+    "sources": [
+     "C8"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Fluorescein angiography showed prolonged choroidal filling.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C8",
+   "N4",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.054,
+   "total": 3.83
+  }
+ },
+ {
+  "patient": "155425",
+  "question": "What was the patient's condition at discharge?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient had no perception of light in the left eye.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N1",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.016,
+   "total": 1.96
+  }
+ },
+ {
+  "patient": "155425",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.018,
+   "total": 0.02
+  }
+ }
+]

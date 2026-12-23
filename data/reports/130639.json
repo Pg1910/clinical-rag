@@ -1,0 +1,142 @@
+{
+ "patient": "130639",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient was scheduled for bilateral total hip replacement due to osteoarthritis of both hips.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient has a medical history of chronic Hepatitis C virus infection.",
+     "sources": [
+      "C2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient decided which hip would be performed first.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Five months after scheduling, the patient was admitted for surgery in a wheelchair.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "New pelvis radiographs were taken, and bilateral RDO was diagnosed.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Elevated inflammatory markers were present due to chronic hepatitis.",
+     "sources": [
+      "N3",
+      "N1"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The right hip was performed through an anterior approach.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An uncemented prosthesis was implanted with no complications.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient was diagnosed with bilateral RDO.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "2 g of cefazolin was administered 20 min before skin incision.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Synovial biopsy revealed fibrosis, chronic inflammation, calcifications, macrophages, and osteoclast giant cells.",
+     "sources": [
+      "C12"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Wound drainage of the right hip occurred 5 days after the second procedure.",
+     "sources": [
+      "N12"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "Empiric antibiotic treatment was started with teicoplanin, amikacin, and rifampicin.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Amikacin was stopped after 3 days due to negative Gram-negative Bacilli results.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 14,
+  "kept": 14,
+  "removed": 0,
+  "corrected": 2
+ },
+ "seconds": {
+  "search": 0.191,
+  "model": 14.98,
+  "check": 0.015,
+  "total": 15.19
+ }
+}

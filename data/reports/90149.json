@@ -1,0 +1,156 @@
+{
+ "patient": "90149",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 63-year-old German man with a past history of tumours was admitted.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He had a malignant melanoma diagnosed 20 years prior on his right loin.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Radical excision and lymph node metastasis were previously treated.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient developed haematuria and renal cell carcinoma was diagnosed.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A suspicious shadow was found in the right lower lobe of the lung.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A 28 × 27 × 20 mm spherical tumour was found in the right atrium.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The T1 weighted image showed homogenous signal intensity and fat tissue.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The tumour didn't show contrast medium uptake.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Transthoracic echocardiography excluded heart valve dysfunction.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The diagnosis was a benign lipoma.",
+     "sources": [
+      "C8"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "The lipoma and a right lower lobe mass were planned for excision.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Heart rate, blood pressure, ECG and lab results were normal except for urea & electrolytes.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The lipoma was walnut-sized and yellow with a smooth surface.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The atrial myocardium showed interstitial fibrosis and giant cell granulomas.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was discharged 9 days after the lipoma excision.",
+     "sources": [
+      "N7",
+      "N10"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The lipoma excision was performed via cardiopulmonary bypass.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.276,
+  "model": 14.48,
+  "check": 0.019,
+  "total": 14.78
+ }
+}

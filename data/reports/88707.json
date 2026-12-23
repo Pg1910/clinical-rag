@@ -1,0 +1,155 @@
+{
+ "patient": "88707",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 39 year-old female presented with worsening pain of the left breast and left chest wall region.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She reports a recurrent palpable mass within the inferior aspect of her left breast.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient reports having had three separate left breast biopsies in the past.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Seven years prior, a biopsy showed dense fibrous stroma with fibrocystic changes.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Three years later, a biopsy showed hyperplastic fibrosis, consistent with fibromatosis.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The patient reports persistent and worsening pain and tenderness within the inferior aspect of her left breast and chest wall region.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Clinical examination revealed volume loss along the entire inferior aspect of her left breast.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient had slight downward tilting of her left nipple and areolar complex.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Three well-healed surgical scars were present along the inferior-lateral aspect of her left inframammary fold.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A mammogram showed scarring and tissue disorganization in the inferior left breast.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The diagnosis is fibromatosis (desmoid tumor).",
+     "sources": [
+      "N22"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "A core biopsy was performed to the palpable left breast mass.",
+     "sources": [
+      "N13"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Immunohistochemical staining was negative for S-100 protein, muscle actin, and cytokeratin AE1/AE3.",
+     "sources": [
+      "N22"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Less than 5% of the spindle cells were positive for Mib1 (Ki-67).",
+     "sources": [
+      "N22"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was scheduled for specialist appointments and treatment.",
+     "sources": [
+      "C13"
+     ],
+     "corrected": true
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient was diagnosed with fibromatosis based on the histology and immunohistochemistry.",
+   "reason": "words",
+   "explanation": "The record does not say this in the passages it cites.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 15,
+  "removed": 1,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.203,
+  "model": 15.92,
+  "check": 0.015,
+  "total": 16.14
+ }
+}

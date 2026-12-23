@@ -1,0 +1,155 @@
+{
+ "patient": "42752",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "An 82-year-old male presented with a large right IIA aneurysm.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He has a long background history of complicated aortoiliac endovascular intervention.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "His comorbidities include chronic renal failure, hypertension, and hyperlipidaemia.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He previously underwent an endovascular AAA repair 9 years prior.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The initial AAA repair resulted in bilateral common iliac artery aneurysms.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "A covered stent was placed across the origin of the right internal iliac artery.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Duplex ultrasound demonstrated the gradual development of bilateral IIA aneurysms.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A CT angiogram showed the sac expanding to 6.4 cm in diameter.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A type II endoleak was identified originating from the left iliac system.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The catheter was situated in the right superior gluteal artery.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has a complex aortoiliac aneurysm with endoleak.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Collateral vessels were embolised with Interlock, Nestor, and Target embolism coils.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "1.5 mL of Lipidiol and 0.5 mL of Histoacryl were injected into the aneurysm sac.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Completion angiography showed no perfusion of the IIA aneurysm sac.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Follow-up imaging demonstrated a stable aneurysm excluded from circulation.",
+     "sources": [
+      "N12"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient made an uneventful recovery.",
+     "sources": [
+      "N12"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 16,
+  "kept": 16,
+  "removed": 0,
+  "corrected": 2
+ },
+ "seconds": {
+  "search": 0.167,
+  "model": 14.58,
+  "check": 0.019,
+  "total": 14.77
+ }
+}

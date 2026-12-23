@@ -1,0 +1,150 @@
+{
+ "patient": "119479",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient was diagnosed with spinal muscular atrophy at one year of age.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He has been bedridden since aspiration pneumonia at age eight.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He experiences dyspnea when turning his neck to the right.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He has experienced TMJ and temporal pain for 10 years.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "He uses continuous positive airway pressure (CPAP) during sleep.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He turned his neck to the left due to difficulty breathing.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He underwent scoliosis surgery in 2008 and 2010.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He had a tracheostomy in the ICU after anesthesia.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": []
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "1 mL of 0.5% levobupivacaine was injected into the TMJ and temporalis fascia.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Oxygen saturation levels were monitored during the procedure.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The clinician will continue to monitor and follow up.",
+     "sources": [
+      "C14"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "He has never walked or moved his arms or legs.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "He is 18 years old, 140 cm tall and 20 kg weight.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The patient has chronic TMJ pain.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Diagnosis"
+  },
+  {
+   "text": "The patient reported no pain after 10 minutes.",
+   "reason": "negation",
+   "explanation": "The record says the opposite, or does not rule this out.",
+   "section": "Treatment and follow-up"
+  },
+  {
+   "text": "Teeth #36, #45, #46, #26 and #13 were extracted and treated.",
+   "reason": "number",
+   "explanation": "A number in this statement is not in the record it cites.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 11,
+  "removed": 5,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.178,
+  "model": 15.5,
+  "check": 0.02,
+  "total": 15.7
+ }
+}

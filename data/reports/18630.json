@@ -1,0 +1,148 @@
+{
+ "patient": "18630",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient had no medical problems during her pregnancy follow-up visits.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced heavy bleeding at day 6 after birth.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced recurrent abundant bleeding on postoperative day 20.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Her hemodynamics were stable on initial examination.",
+     "sources": [
+      "C14"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient experienced heavy bleeding on day 3 after admission.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Her hemoglobin was 4.8 g/dL.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Abdominal ultrasonography revealed normal ovaries.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A CT scan showed findings suggestive of aneurysmal filling.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The angiography revealed an arteriovenous fistula.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The artery fistula was closed with a coil.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient had an arteriovenous fistula and aneurysm filling.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "4 units of erythrocyte suspension were administered.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient underwent emergency surgery.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was discharged on postoperative day 15.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Informed consent was obtained.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 15,
+  "kept": 15,
+  "removed": 0,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.18,
+  "model": 13.24,
+  "check": 0.006,
+  "total": 13.43
+ }
+}

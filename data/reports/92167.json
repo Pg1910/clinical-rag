@@ -1,0 +1,146 @@
+{
+ "patient": "92167",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with episodes of intermittent gross hematuria.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He had a history of colorectal carcinoma treated with resection, chemotherapy, and radiotherapy.",
+     "sources": [
+      "C2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Ureteric strictures developed on both sides after radiotherapy.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Gross hematuria with blood clots occurred one day after stent change.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The urine specimen showed few red and white blood cells.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A multiphase CT of the abdomen and pelvis revealed no bleeding source.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient had a fistula at the distal common iliac artery.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "A stent graft was deployed across the fistula.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A postoperative angiogram showed complete closure of the fistula.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient received adequate blood transfusion and fluid replacement.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient made a rapid and unremarkable recovery.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient lost his right kidney twelve months later.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "Retrograde pyelography and cystoscopy showed hematuria from the right ureter.",
+   "reason": "side",
+   "explanation": "The side of the body does not match the record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "An ureteroscopy on both ureteric sides found no suspicious findings.",
+   "reason": "negation",
+   "explanation": "The record says the opposite, or does not rule this out.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "An arteriography failed to identify the source of bleeding.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  }
+ ],
+ "counts": {
+  "written": 15,
+  "kept": 12,
+  "removed": 3,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.176,
+  "model": 33.59,
+  "check": 0.011,
+  "total": 33.78
+ }
+}

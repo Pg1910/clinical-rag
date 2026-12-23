@@ -1,0 +1,153 @@
+{
+ "patient": "91000",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "A 35 year old male presented with left sided chest pain that started the night before and worsened over time.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The pain was precipitated by a stressful situation and radiated to his left shoulder.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He experienced mild left sided chest pains similar to the current episode, occurring with stress or exertion.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Cardiac and pulmonary examinations were normal.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A lipid profile showed elevated cholesterol of 238 mg/dl.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Non-sustained ventricular tachycardia was detected during hospitalization.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An echocardiogram revealed a dilated left atrium and apical wall motion abnormality.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient was diagnosed with a cardiac mass.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Cardiac catheterization revealed a tumor blush with neovascularization.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A CT scan identified a 6 cm solid mass in the left atrium.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A transesophageal echocardiogram confirmed the large mass compressing the left atrium.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Open heart surgery was performed for definitive diagnosis and management.",
+     "sources": [
+      "N11"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The surgery revealed an indurated mass extending to the left atrial appendage.",
+     "sources": [
+      "N12"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient had a five pack-year history of smoking and occasional alcohol consumption.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "He had not sought medical attention for prior transient chest pain.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "His blood pressure was 165/81 mmHg at the time of arrival.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 13,
+  "removed": 3,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.25,
+  "model": 16.49,
+  "check": 0.014,
+  "total": 16.75
+ }
+}

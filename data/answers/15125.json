@@ -1,0 +1,129 @@
+[
+ {
+  "patient": "15125",
+  "question": "What condition did the Cerebral angiography and aortogram point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Cerebral angiography and aortogram showed total occlusion of left common carotid artery from its origin.",
+    "sources": [
+     "C17"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "It also showed 90% occlusion of right common carotid artery from its origin.",
+    "sources": [
+     "C17"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C17",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.79
+  }
+ },
+ {
+  "patient": "15125",
+  "question": "What did the physical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Physical examination revealed no neurological deficit.",
+    "sources": [
+     "C10"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Radial and brachial arteries were impalpable bilaterally.",
+    "sources": [
+     "C10"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Right to left blood pressure discrepancies were detected.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C10",
+   "C14"
+  ],
+  "seconds": {
+   "search": 0.027,
+   "total": 3.5
+  }
+ },
+ {
+  "patient": "15125",
+  "question": "How did the patient respond to prednisone?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "We started the patient on 20 mg prednisone resulting in a reduction of ESR.",
+    "sources": [
+     "C21"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Further the patient was referred for endovascular coil embolization.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "Normalization of C Reactive Protein occurred with prednisone.",
+    "sources": [
+     "C21"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C21",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.031,
+   "total": 3.65
+  }
+ },
+ {
+  "patient": "15125",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 1.96
+  }
+ }
+]

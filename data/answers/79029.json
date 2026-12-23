@@ -1,0 +1,108 @@
+[
+ {
+  "patient": "79029",
+  "question": "What condition did the Arteriography point to?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Arteriography found a popliteal pseudoaneurysm near the bifurcation.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C3",
+   "C10",
+   "N8"
+  ],
+  "seconds": {
+   "search": 0.017,
+   "total": 2.0
+  }
+ },
+ {
+  "patient": "79029",
+  "question": "What did the physical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "There was a large mass (28 × 10 cm) in the popliteal fossa.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The lesion was soft, fluctuant, and painless in palpation.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The neurological examination of the lower leg was normal.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C8",
+   "N11"
+  ],
+  "seconds": {
+   "search": 0.027,
+   "total": 3.65
+  }
+ },
+ {
+  "patient": "79029",
+  "question": "When did the swelling start?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "It started 11 years ago.",
+    "sources": [
+     "C2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N5",
+   "C2",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.02,
+   "total": 1.85
+  }
+ },
+ {
+  "patient": "79029",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.031,
+   "total": 0.03
+  }
+ }
+]

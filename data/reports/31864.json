@@ -1,0 +1,147 @@
+{
+ "patient": "31864",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with inability to walk for the last 4 years, associated with severe weakness and bone pain.",
+     "sources": [
+      "C2",
+      "C3"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "Her condition began at age 2.5 years when she did not walk, and she could never run.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She experienced difficulty walking and leg pain during pregnancy.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "There is no family history of a similar condition.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The patient was 144 cm tall and weighed 49 kg.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She had generalized weakness and tenderness in her extremities.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Examination revealed bowing of the legs and genu valgus.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A normal nerve conduction study was performed.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has osteomalacia.",
+     "sources": [
+      "C12"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Calcitriol was given at 0.25 mg daily for short periods.",
+     "sources": [
+      "C8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She stopped all treatments when she did not see improvement.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Follow-up was recommended.",
+     "sources": [
+      "C12"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "She reported weakness preventing turning over in bed for the last 2 years, with pain throughout her body.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "She was shorter than her family members.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "The patient was shorter than her family members.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 15,
+  "kept": 12,
+  "removed": 3,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.172,
+  "model": 13.69,
+  "check": 0.007,
+  "total": 13.87
+ }
+}

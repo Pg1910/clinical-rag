@@ -1,0 +1,155 @@
+{
+ "patient": "136355",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with 40% acute flame burns to the neck, chest, and upper limbs.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient has a history of multiple abdominal surgeries due to tuberculosis 10 years prior.",
+     "sources": [
+      "C3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "She experienced a burst abdomen following an exploratory laparotomy.",
+     "sources": [
+      "C3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A temporary colostomy was performed and subsequently closed.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient developed a large ventral hernia after the initial repair.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "The skin over a ventral hernia showed second-degree deep dermal burns.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A Type 2 abdominal wall defect was identified.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A fascia lata graft, 18 cm × 10 cm, was harvested from the left thigh.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A TFL myocutaneous flap was planned from the right thigh.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The abdominal defect measured 20 cm × 12 cm in the lower two-third of the abdomen.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient has a Type 2 abdominal wall defect.",
+     "sources": [
+      "C6"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "A TFL graft was harvested from the left thigh.",
+     "sources": [
+      "C7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An islanded TFL myocutaneous flap was harvested from the right thigh.",
+     "sources": [
+      "C7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The fascia lata graft was sutured to the edge of the abdominal wall.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The postoperative period was uneventful with drain removal on day 6.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Sutures were removed on the 14th postoperative day.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [],
+ "counts": {
+  "written": 16,
+  "kept": 16,
+  "removed": 0,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.171,
+  "model": 14.34,
+  "check": 0.01,
+  "total": 14.52
+ }
+}

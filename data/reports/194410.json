@@ -1,0 +1,126 @@
+{
+ "patient": "194410",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with chest and back pain for two weeks prior to admission.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was conscious and moving all his limbs.",
+     "sources": [
+      "C4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Physical examination revealed stable vital signs.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A CTA of the aorta showed a dissection flap from the left subclavian artery.",
+     "sources": [
+      "C5"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The aberrant right subclavian artery crossed posterior to the trachea.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient had a dissection of the aorta.",
+     "sources": [
+      "C5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "An angiogram was performed intraoperatively.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient was discharged one day after the surgery.",
+     "sources": [
+      "C8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Follow-up included chest X-ray, CTA, and 3D aorta reconstruction.",
+     "sources": [
+      "N10"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Postoperative care instructions and follow-up appointments were scheduled.",
+     "sources": [
+      "C9"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "He took nonsteroidal anti-inflammatory drugs, but they were ineffective.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "The patient underwent thoracic endovascular repair (TEVAR) via the right femoral approach.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 12,
+  "kept": 10,
+  "removed": 2,
+  "corrected": 0
+ },
+ "seconds": {
+  "search": 0.154,
+  "model": 10.61,
+  "check": 0.01,
+  "total": 10.77
+ }
+}

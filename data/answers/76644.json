@@ -1,0 +1,75 @@
+[
+ {
+  "patient": "76644",
+  "question": "What did the palpation show?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N6",
+   "C13",
+   "N8"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 0.03
+  }
+ },
+ {
+  "patient": "76644",
+  "question": "Where was the progressive atrophy on the left half of the face located?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Progressive atrophy was on the left half of the face.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The atrophy was in the left malar area.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "It resulted in atrophy of fat and subcutaneous tissue.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N8",
+   "N11"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 3.37
+  }
+ },
+ {
+  "patient": "76644",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N1",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.024,
+   "total": 2.46
+  }
+ }
+]

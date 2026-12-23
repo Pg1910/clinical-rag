@@ -1,0 +1,136 @@
+[
+ {
+  "patient": "67707",
+  "question": "How did the patient respond to conservative management?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "He failed conservative management and underwent a repeat arthroscopy a year later.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient failed conservative management and 1 year later underwent a repeat arthroscopy.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient reported swelling and increased discomfort after the initial MSC therapy.",
+    "sources": [
+     "N60"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient reported minor swelling and discomfort for 2 weeks.",
+    "sources": [
+     "N61"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C3",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 4.61
+  }
+ },
+ {
+  "patient": "67707",
+  "question": "Why was the arthroscopy performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A chondral biopsy was taken.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "An unstable fibro-cartilaginous cap was debrided.",
+    "sources": [
+     "N12"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The lesion was stable.",
+    "sources": [
+     "C3"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "An unstable 3 cm × 3 cm lesion was removed.",
+    "sources": [
+     "N5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "N12",
+   "C3"
+  ],
+  "seconds": {
+   "search": 0.038,
+   "total": 4.48
+  }
+ },
+ {
+  "patient": "67707",
+  "question": "Where was the knee pain located?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient had increasing right knee pain.",
+    "sources": [
+     "C1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C12",
+   "N14"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 2.28
+  }
+ },
+ {
+  "patient": "67707",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N3",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 0.03
+  }
+ }
+]

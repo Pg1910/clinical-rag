@@ -1,0 +1,142 @@
+[
+ {
+  "patient": "194410",
+  "question": "What did the CTA of the aorta show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The CTA of the aorta revealed a large dissection flap from the origin of the left subclavian artery extending down to the level of renal arteries.",
+    "sources": [
+     "C5"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The CTA showed enlargement of the false lumen at the proximal aorta with a large aneurysmal dilatation.",
+    "sources": [
+     "C5"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "N10",
+   "C5"
+  ],
+  "seconds": {
+   "search": 0.017,
+   "total": 2.85
+  }
+ },
+ {
+  "patient": "194410",
+  "question": "What did the physical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Physical examination revealed stable vital signs.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The patient was conscious and moving all his limbs.",
+    "sources": [
+     "C4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Warm palpable pulses were noted in the upper arms.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "The bilateral upper arms’ blood supply was examined.",
+    "sources": [
+     "N10"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C4",
+   "N10"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 4.52
+  }
+ },
+ {
+  "patient": "194410",
+  "question": "Why was thoracic endovascular repair (tevar) given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A 34 mm × 15 cm stent graft was used.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The intimal entry tear was covered by the stent.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The false lumen was obliterated during the TEVAR.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [
+   {
+    "text": "TEVAR was given two days after admission via the right femoral approach.",
+    "reason": "name",
+    "explanation": "This names something that is nowhere in the patient's record."
+   }
+  ],
+  "closest": [
+   "N6",
+   "N7",
+   "C6"
+  ],
+  "seconds": {
+   "search": 0.02,
+   "total": 4.85
+  }
+ },
+ {
+  "patient": "194410",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C3",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.022,
+   "total": 2.45
+  }
+ }
+]

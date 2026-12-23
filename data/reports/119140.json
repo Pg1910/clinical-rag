@@ -1,0 +1,118 @@
+{
+ "patient": "119140",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with osteoarthritis of the right knee, experiencing morning stiffness, pain after walking, and difficulty with full knee flexion.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient also reported bilateral painless swollen calf muscles noticed a few years prior.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient’s past medical history was uneventful.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": true
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Physical examination revealed a swollen soleus muscle on both sides, with a 10 by 3 cm swelling on the right leg and a 3 by 3 cm swelling on the left leg.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Lower leg muscle strength was full and reflexes were normal.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An MRI revealed bilateral multiple saccular intramuscular venous malformations in the soleus muscle.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": []
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Steroid infiltration with lidocaine was initiated for osteoarthritis.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Conservative management was agreed upon due to the asymptomatic nature of the malformations.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Follow-up was scheduled at three months with continued conservative treatment for the knee.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The patient’s symptoms are attributed to bilateral intramuscular venous malformations of the soleus muscle.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Diagnosis"
+  },
+  {
+   "text": "The swollen calf muscles remained asymptomatic at three months.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 11,
+  "kept": 9,
+  "removed": 2,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.155,
+  "model": 11.52,
+  "check": 0.116,
+  "total": 11.79
+ }
+}

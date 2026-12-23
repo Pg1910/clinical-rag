@@ -1,0 +1,100 @@
+[
+ {
+  "patient": "64196",
+  "question": "What did the CT scan show?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N8",
+   "C15",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 1.78
+  }
+ },
+ {
+  "patient": "64196",
+  "question": "What did the doppler ultrasound show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Doppler ultrasound showed a good morphologic and hemodynamic result.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C12",
+   "N8"
+  ],
+  "seconds": {
+   "search": 0.041,
+   "total": 1.86
+  }
+ },
+ {
+  "patient": "64196",
+  "question": "Why was intravenous anticoagulant therapy given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient received an intravenous anticoagulant therapy by heparin.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [
+   {
+    "text": "Heparin was given intravenously.",
+    "reason": "name",
+    "explanation": "This names something that is nowhere in the patient's record."
+   }
+  ],
+  "closest": [
+   "N7",
+   "C11",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 2.62
+  }
+ },
+ {
+  "patient": "64196",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient received intravenous heparin and then oral anticoagulants.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.038,
+   "total": 2.12
+  }
+ }
+]

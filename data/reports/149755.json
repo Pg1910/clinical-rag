@@ -1,0 +1,154 @@
+{
+ "patient": "149755",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented following a road traffic accident.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The wound was 20cm by 8cms and extended to the ankle joint.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Periosteum was exposed in the lower third of the tibia.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient provided informed consent for publication.",
+     "sources": [
+      "C3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "Radiographs showed a distal third tibia fracture with a comminuted segment.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The fibula fracture was a short oblique fracture.",
+     "sources": [
+      "N2"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Debridement was performed within 2 hours of the injury.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Broad-spectrum intravenous antibiotics were administered.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient had a non-union tibia fracture.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Bone grafting and bridge fibula grafting were performed at 4 weeks.",
+     "sources": [
+      "N6",
+      "N4"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "The patient was placed in a long knee brace and advised non-weight bearing.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Good callus formation was seen at two months post grafting.",
+     "sources": [
+      "N8"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Complete union was achieved at 7 months post surgery.",
+     "sources": [
+      "N9"
+     ],
+     "corrected": false
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "She had a grade IIIb compound fracture of the left tibia.",
+   "reason": "side",
+   "explanation": "The side of the body does not match the record.",
+   "section": "What the patient reported"
+  },
+  {
+   "text": "A biplanar external fixator was applied to the fracture.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Examination and tests"
+  },
+  {
+   "text": "A patella tendon bearing cast and partial weight bearing was applied.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 16,
+  "kept": 13,
+  "removed": 3,
+  "corrected": 1
+ },
+ "seconds": {
+  "search": 0.168,
+  "model": 13.29,
+  "check": 0.013,
+  "total": 13.47
+ }
+}

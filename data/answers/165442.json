@@ -1,0 +1,116 @@
+[
+ {
+  "patient": "165442",
+  "question": "How did the patient respond to conservative management?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Patient responded well to conservative management with intravenous fluids.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": true
+   },
+   {
+    "text": "The patient was stable after initial conservative management.",
+    "sources": [
+     "C10"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A thorough debridement of necrotic skin was performed.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Split skin grafting was then performed.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C10",
+   "N1"
+  ],
+  "seconds": {
+   "search": 0.021,
+   "total": 4.0
+  }
+ },
+ {
+  "patient": "165442",
+  "question": "What was the patient's condition at discharge?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The patient was discharged after 18 days with advice to wear an abdominal binder.",
+    "sources": [
+     "N8",
+     "N5"
+    ],
+    "corrected": true
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "C13",
+   "N5",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.024,
+   "total": 2.16
+  }
+ },
+ {
+  "patient": "165442",
+  "question": "When did the septic shock start?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "He presented to us in septic shock.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "N1",
+   "C6"
+  ],
+  "seconds": {
+   "search": 0.032,
+   "total": 2.67
+  }
+ },
+ {
+  "patient": "165442",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N4"
+  ],
+  "seconds": {
+   "search": 0.035,
+   "total": 2.65
+  }
+ }
+]

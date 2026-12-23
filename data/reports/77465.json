@@ -1,0 +1,148 @@
+{
+ "patient": "77465",
+ "written_by": "gemma3:4b",
+ "sections": [
+  {
+   "key": "subjective",
+   "title": "What the patient reported",
+   "statements": [
+    {
+     "text": "The patient presented with dump pain on the right back and a swelling in that area for several weeks.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He was in good state and very active.",
+     "sources": [
+      "N1"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The patient had a thoracic trauma at work one year ago.",
+     "sources": [
+      "C4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "He was diagnosed with a simple fracture of the 9th right rib.",
+     "sources": [
+      "C5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "objective",
+   "title": "Examination and tests",
+   "statements": [
+    {
+     "text": "An X-ray showed a shadow in the lower part of the right hemithorax.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A CT-scan revealed a tumor measuring 8 × 4 cm with heterogeneous density.",
+     "sources": [
+      "N3"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "The tumor involved the 9th rib and adjacent intercostal spaces.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": true
+    },
+    {
+     "text": "Micronodular infiltrations were seen in both lungs, up to 5 mm in diameter.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "A 1 cm nodule was found in the lower lobe of the right lung.",
+     "sources": [
+      "N4"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "assessment",
+   "title": "Diagnosis",
+   "statements": [
+    {
+     "text": "The patient was diagnosed with a malignant tumor of the thoracic wall.",
+     "sources": [
+      "N5"
+     ],
+     "corrected": false
+    }
+   ]
+  },
+  {
+   "key": "plan",
+   "title": "Treatment and follow-up",
+   "statements": [
+    {
+     "text": "Frozen biopsy and excision biopsy of the tumor and lung lesions were performed.",
+     "sources": [
+      "N6"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "Five nodular lesions were sampled from the right lung and the tumor.",
+     "sources": [
+      "N7"
+     ],
+     "corrected": false
+    },
+    {
+     "text": "An oncologic resection of the tumor was performed, removing three ribs.",
+     "sources": [
+      "N7",
+      "N8"
+     ],
+     "corrected": true
+    }
+   ]
+  }
+ ],
+ "removed": [
+  {
+   "text": "The biopsies were negative for malignant cells.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  },
+  {
+   "text": "A polypropylene mesh was applied to correct the defect.",
+   "reason": "name",
+   "explanation": "This names something that is nowhere in the patient's record.",
+   "section": "Treatment and follow-up"
+  }
+ ],
+ "counts": {
+  "written": 15,
+  "kept": 13,
+  "removed": 2,
+  "corrected": 2
+ },
+ "seconds": {
+  "search": 0.337,
+  "model": 13.84,
+  "check": 0.015,
+  "total": 14.19
+ }
+}

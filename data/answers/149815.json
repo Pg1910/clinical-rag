@@ -1,0 +1,86 @@
+[
+ {
+  "patient": "149815",
+  "question": "What did the Laboratory test show?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C4",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.019,
+   "total": 0.02
+  }
+ },
+ {
+  "patient": "149815",
+  "question": "What did the rx-ray show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The initial Rx-ray displayed a femoral neck fracture.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C4",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 2.13
+  }
+ },
+ {
+  "patient": "149815",
+  "question": "Why was internal drainage of the ureter given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "An internal drainage of the ureter was introduced and left in situ for three months.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N7",
+   "C13",
+   "N6"
+  ],
+  "seconds": {
+   "search": 0.029,
+   "total": 2.15
+  }
+ },
+ {
+  "patient": "149815",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.057,
+   "total": 3.02
+  }
+ }
+]

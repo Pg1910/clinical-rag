@@ -1,0 +1,25 @@
+{
+ "answerable": {
+  "tested": 120,
+  "answered": {
+   "mean": 0.9333,
+   "low": 0.875,
+   "high": 0.975
+  },
+  "correct": {
+   "mean": 0.5333,
+   "low": 0.45,
+   "high": 0.6179
+  },
+  "similarity": 0.759
+ },
+ "unanswerable": {
+  "tested": 120,
+  "declined": {
+   "mean": 0.7833,
+   "low": 0.7168,
+   "high": 0.8496
+  }
+ },
+ "seconds": 1.7
+}

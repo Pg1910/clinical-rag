@@ -1,0 +1,122 @@
+[
+ {
+  "patient": "64941",
+  "question": "What did the CT scan with no contrast show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The CT scan with no contrast showed no evidence of any acute or significant intracranial abnormality and no bleeding.",
+    "sources": [
+     "C12"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "C12",
+   "N5"
+  ],
+  "seconds": {
+   "search": 0.032,
+   "total": 2.27
+  }
+ },
+ {
+  "patient": "64941",
+  "question": "What did the physical examination show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Physical examination was normal including cardiac and neurological exam.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Vital signs were within normal limits.",
+    "sources": [
+     "C9"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The cardiac catheterization did not show any narrowing or disease of vessels.",
+    "sources": [
+     "C10"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "Ejection fraction was 65%.",
+    "sources": [
+     "C10"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N4",
+   "C9",
+   "C10"
+  ],
+  "seconds": {
+   "search": 0.032,
+   "total": 4.4
+  }
+ },
+ {
+  "patient": "64941",
+  "question": "Why was tpa given?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Neurology recommended the use of tPA as the patient was within the window period.",
+    "sources": [
+     "N6"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The primary team made the decision to recheck the aPTT since the patient was within the therapeutic window for tPA.",
+    "sources": [
+     "N7"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "C14",
+   "N7"
+  ],
+  "seconds": {
+   "search": 0.028,
+   "total": 2.94
+  }
+ },
+ {
+  "patient": "64941",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N2",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.026,
+   "total": 2.93
+  }
+ }
+]

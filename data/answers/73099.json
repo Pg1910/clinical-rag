@@ -1,0 +1,115 @@
+[
+ {
+  "patient": "73099",
+  "question": "What did the Barium swallow test show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A barium swallow test revealed a narrowing of upper esophageal lumen to 7 mm.",
+    "sources": [
+     "N11"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The test showed two diverticula on the right side not emptying contrast.",
+    "sources": [
+     "N11"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "A barium swallow test also showed a weakening of the esophageal mucous membrane.",
+    "sources": [
+     "N11"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N11",
+   "N4",
+   "C7"
+  ],
+  "seconds": {
+   "search": 0.055,
+   "total": 4.61
+  }
+ },
+ {
+  "patient": "73099",
+  "question": "What did the ct scan show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "A CT scan of the chest and abdomen showed a thickening of the esophageal wall at 7 mm.",
+    "sources": [
+     "N10"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The barium swallow test revealed a narrowing of the upper esophageal lumen to 7 mm.",
+    "sources": [
+     "N11"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N6",
+   "N10",
+   "C9"
+  ],
+  "seconds": {
+   "search": 0.043,
+   "total": 3.41
+  }
+ },
+ {
+  "patient": "73099",
+  "question": "Why was the endoscopic esophageal dilatation performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "Endoscopic dilatation of esophageal stenosis was performed in 1997.",
+    "sources": [
+     "N4"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N12",
+   "N4",
+   "C7"
+  ],
+  "seconds": {
+   "search": 0.036,
+   "total": 2.5
+  }
+ },
+ {
+  "patient": "73099",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gemma3:4b",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N13",
+   "N1",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.034,
+   "total": 2.33
+  }
+ }
+]

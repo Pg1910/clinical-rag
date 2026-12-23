@@ -1,0 +1,101 @@
+[
+ {
+  "patient": "159570",
+  "question": "What did the periodontal pocket probing show?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The distal area of the tooth had a periodontal pocket of 9mm probing depth.",
+    "sources": [
+     "N2"
+    ],
+    "corrected": false
+   },
+   {
+    "text": "The disto-labial area of the canine had 10 and 9 mm of periodontal pocket, respectively.",
+    "sources": [
+     "N10"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N2",
+   "C7",
+   "N3"
+  ],
+  "seconds": {
+   "search": 0.023,
+   "total": 3.23
+  }
+ },
+ {
+  "patient": "159570",
+  "question": "How did the patient respond to root canal treatment?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "She was relieved of acute symptoms.",
+    "sources": [
+     "N3"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N3",
+   "C9",
+   "N8"
+  ],
+  "seconds": {
+   "search": 0.041,
+   "total": 2.32
+  }
+ },
+ {
+  "patient": "159570",
+  "question": "Why was the orthognathic surgery on upper maxilla performed?",
+  "written_by": "gemma3:4b",
+  "found": true,
+  "statements": [
+   {
+    "text": "The orthognathic surgery was done on upper maxilla.",
+    "sources": [
+     "N1"
+    ],
+    "corrected": false
+   }
+  ],
+  "removed": [],
+  "closest": [
+   "N1",
+   "C2",
+   "N12"
+  ],
+  "seconds": {
+   "search": 0.041,
+   "total": 2.61
+  }
+ },
+ {
+  "patient": "159570",
+  "question": "Does the patient have any drug allergies?",
+  "written_by": "gate",
+  "found": false,
+  "statements": [],
+  "removed": [],
+  "closest": [
+   "N1",
+   "N3",
+   "N2"
+  ],
+  "seconds": {
+   "search": 0.025,
+   "total": 0.02
+  }
+ }
+]
